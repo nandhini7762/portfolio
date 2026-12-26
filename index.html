@@ -1,0 +1,2515 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>
+
+/* Technical Skills Marquee Animation */
+@keyframes skills-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.skills-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: skills-marquee 35s linear infinite;
+  will-change: transform;
+}
+
+.skills-marquee-group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 2.5rem;
+  padding-right: 2.5rem;
+}
+
+.skills-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skills-marquee-track {
+    animation: none;
+  }
+}
+@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-error-container":"#ffdad6","on-tertiary-fixed-variant":"#47464a","inverse-primary":"#4b6700","surface":"#12131a","background":"#12131a","on-secondary":"#213600","on-error":"#690005","surface-variant":"#33343c","error-container":"#93000a","secondary-fixed":"#b2f746","error":"#ffb4ab","on-primary-fixed":"#141f00","secondary-fixed-dim":"#98da27","surface-container-high":"#292931","on-tertiary":"#303033","primary":"#ffffff","on-primary-fixed-variant":"#384e00","on-surface-variant":"#c3c9af","on-primary":"#253500","surface-dim":"#12131a","on-background":"#e3e1ec","surface-container-highest":"#33343c","on-secondary-fixed-variant":"#334f00","outline":"#8d937b","tertiary-fixed-dim":"#c8c6c9","primary-fixed":"#bcf537","on-tertiary-fixed":"#1b1b1e","on-secondary-fixed":"#121f00","surface-bright":"#383941","surface-container-lowest":"#0d0e15","tertiary-fixed":"#e4e1e5","outline-variant":"#434935","inverse-surface":"#e3e1ec","inverse-on-surface":"#2f3038","primary-container":"#bcf537","secondary":"#9ddf2e","tertiary":"#ffffff","primary-fixed-dim":"#a1d80e","surface-tint":"#a1d80e","tertiary-container":"#e4e1e5","on-tertiary-container":"#656467","on-primary-container":"#506e00","surface-container":"#1e1f26","surface-container-low":"#1a1b22","secondary-container":"#83c300","on-surface":"#e3e1ec","on-secondary-container":"#304b00"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xs":"0.25rem","space-md":"1rem","space-xl":"2.5rem","space-lg":"1.5rem","space-sm":"0.5rem","gutter":"1.5rem","gutter-mobile":"1rem","margin-mobile":"1.25rem","margin":"3rem"},"fontFamily":{"display-hero-mobile":["Space Grotesk"],"display-hero":["Space Grotesk"],"headline-xl":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"],"body-md":["Inter"],"label-code":["Space Grotesk"],"body-sm":["Inter"],"headline-xl-mobile":["Space Grotesk"],"headline-md":["Space Grotesk"],"headline-lg":["Space Grotesk"],"body-lg":["Inter"],"label-sm":["Space Grotesk"]},"fontSize":{"display-hero-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-hero":["64px",{"lineHeight":"72px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-xl":["44px",{"lineHeight":"52px","letterSpacing":"-0.025em","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"label-code":["12px",{"lineHeight":"16px","letterSpacing":"0.06em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"headline-xl-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["22px",{"lineHeight":"30px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}]}}}};</script>
+<style id="portfolio-premium-enhancements">
+  :root { color-scheme: dark; --qa-bg:#12131A; --qa-section:#0D0E15; --qa-card:#1A1B22; --qa-white:#FFFFFF; --qa-text:#E3E1EC; --qa-muted:#C3C9AF; --qa-lime:#B2F746; --qa-border:#33343C; }
+  html { scroll-behavior:smooth; scroll-padding-top:88px; }
+  body { background:var(--qa-bg); color:var(--qa-text); overflow-x:hidden; }
+  img { max-width:100%; }
+  h1,h2,h3,h4 { text-wrap:balance; }
+  section[id] { scroll-margin-top:88px; }
+  section h2, #professional-projects .qa-heading h2 { color:var(--qa-white) !important; }
+  #mobile-menu { background:rgba(18,19,26,.97)!important; border-color:var(--qa-border)!important; box-shadow:0 20px 45px rgba(0,0,0,.35); }
+  #mobile-menu a { color:var(--qa-muted)!important; transition:color .2s ease, transform .2s ease; }
+  #mobile-menu a:hover, #mobile-menu a:focus-visible { color:var(--qa-lime)!important; transform:translateX(4px); }
+  header { transition:background .25s ease, box-shadow .25s ease, border-color .25s ease; }
+  header.is-scrolled { background:rgba(18,19,26,.96)!important; box-shadow:0 12px 35px rgba(0,0,0,.24); border-color:rgba(178,247,70,.16)!important; }
+  header nav a { position:relative; }
+  header nav a::after { content:""; position:absolute; left:0; bottom:-8px; width:100%; height:2px; background:var(--qa-lime); transform:scaleX(0); transform-origin:left; transition:transform .25s ease; }
+  header nav a:hover::after, header nav a.is-active::after { transform:scaleX(1); }
+  header nav a.is-active { color:var(--qa-lime)!important; }
+  .qa-reveal { opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+  .qa-reveal.is-revealed { opacity:1; transform:translateY(0); }
+  .qa-reveal[data-reveal-delay="1"] { transition-delay:.08s; }
+  .qa-reveal[data-reveal-delay="2"] { transition-delay:.16s; }
+  .qa-reveal[data-reveal-delay="3"] { transition-delay:.24s; }
+  #hero .hero-enter { opacity:0; transform:translateY(20px); animation:hero-enter .8s cubic-bezier(.2,.7,.2,1) forwards; }
+  #hero .hero-enter:nth-child(2) { animation-delay:.12s; }
+  #hero .hero-enter:nth-child(3) { animation-delay:.22s; }
+  @keyframes hero-enter { to { opacity:1; transform:translateY(0); } }
+  /* Gentle blinking animation for the three profile-image telemetry cards */
+  .profile-telemetry-blink { animation:profile-telemetry-blink 1.8s ease-in-out infinite; }
+  .profile-telemetry-delay-1 { animation-delay:0s; }
+  .profile-telemetry-delay-2 { animation-delay:.45s; }
+  .profile-telemetry-delay-3 { animation-delay:.9s; }
+  @keyframes profile-telemetry-blink { 0%,100% { opacity:1; filter:brightness(1); } 50% { opacity:.58; filter:brightness(1.22); } }
+  @media (prefers-reduced-motion: reduce) { .profile-telemetry-blink { animation:none; } }
+  #hero .portrait-frame { animation:portrait-float 7s ease-in-out infinite; }
+  @keyframes portrait-float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-8px); } }
+  .qa-back-top { position:fixed; right:22px; bottom:22px; z-index:45; width:46px; height:46px; display:grid; place-items:center; border:1px solid rgba(178,247,70,.45); border-radius:13px; color:#12131A; background:#B2F746; box-shadow:0 8px 28px rgba(178,247,70,.18); opacity:0; visibility:hidden; transform:translateY(12px); transition:all .25s ease; cursor:pointer; }
+  .qa-back-top.visible { opacity:1; visibility:visible; transform:translateY(0); }
+  .qa-back-top:hover { transform:translateY(-4px); box-shadow:0 12px 34px rgba(178,247,70,.3); }
+  a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline:2px solid var(--qa-lime); outline-offset:4px; }
+  #professional-projects .qa-card { will-change:transform,opacity; }
+  #professional-projects .qa-card h3 { color:var(--qa-white); }
+  #professional-projects .qa-card:hover { transition-delay:0ms!important; }
+  .qa-loader { position:fixed; inset:0; z-index:9999; display:grid; place-items:center; padding:24px; background:#12131A; opacity:1; visibility:visible; transition:opacity .55s ease, visibility .55s ease; }
+  .qa-loader.is-done { opacity:0; visibility:hidden; pointer-events:none; }
+  .qa-loader::before { content:""; position:absolute; width:min(70vw,620px); aspect-ratio:1; border-radius:50%; background:rgba(178,247,70,.07); filter:blur(100px); pointer-events:none; }
+  .qa-loader-panel { position:relative; width:min(100%,590px); padding:clamp(24px,5vw,42px); border:1px solid #33343C; border-radius:20px; background:linear-gradient(145deg,#1A1B22,#0D0E15); box-shadow:0 25px 90px rgba(0,0,0,.45), inset 0 1px rgba(255,255,255,.04); }
+  .qa-loader-top { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:30px; color:#C3C9AF; font:600 11px/1.4 "Space Grotesk",sans-serif; letter-spacing:.16em; text-transform:uppercase; }
+  .qa-loader-brand { display:flex; align-items:center; gap:10px; color:#FFFFFF; }
+  .qa-loader-icon { width:42px; height:42px; display:grid; place-items:center; border:1px solid rgba(178,247,70,.35); border-radius:12px; color:#B2F746; background:rgba(178,247,70,.08); animation:loader-pulse 1.8s ease-in-out infinite; }
+  @keyframes loader-pulse { 50% { box-shadow:0 0 24px rgba(178,247,70,.2); transform:scale(1.04); } }
+  .qa-loader-terminal { padding:18px; min-height:190px; border:1px solid #33343C; border-radius:12px; background:#0D0E15; font:500 12px/2 "Space Grotesk",monospace; color:#C3C9AF; }
+  .qa-loader-line { display:flex; gap:10px; opacity:.32; transition:opacity .25s ease, color .25s ease; }
+  .qa-loader-line.active { opacity:1; color:#B2F746; }
+  .qa-loader-line.done { opacity:.72; color:#E3E1EC; }
+  .qa-loader-line .status { color:#B2F746; }
+  .qa-progress-meta { display:flex; justify-content:space-between; gap:12px; margin:24px 0 10px; color:#C3C9AF; font:600 11px "Space Grotesk",sans-serif; letter-spacing:.1em; }
+  .qa-progress-track { height:5px; overflow:hidden; border-radius:20px; background:#33343C; }
+  .qa-progress-fill { width:0; height:100%; border-radius:20px; background:linear-gradient(90deg,#83C300,#B2F746); box-shadow:0 0 16px rgba(178,247,70,.45); transition:width .16s linear; }
+  .qa-loader-foot { display:flex; justify-content:space-between; gap:12px; margin-top:18px; color:#8D937B; font:500 10px "Space Grotesk",sans-serif; letter-spacing:.1em; text-transform:uppercase; }
+  .qa-loader-scan { height:1px; margin-top:16px; overflow:hidden; background:#33343C; }
+  .qa-loader-scan::after { content:""; display:block; width:28%; height:100%; background:#B2F746; box-shadow:0 0 12px #B2F746; animation:scan-line 1.5s ease-in-out infinite; }
+  @keyframes scan-line { from { transform:translateX(-110%); } to { transform:translateX(460%); } }
+  @media(max-width:640px) {
+    #hero h1 { font-size:clamp(2.35rem,10vw,3.4rem)!important; line-height:1.12!important; }
+    #hero .portrait-frame { margin:12px; }
+    .qa-loader-panel { padding:22px 18px; }
+    .qa-loader-terminal { min-height:178px; font-size:10px; }
+    .qa-back-top { right:14px; bottom:14px; }
+  }
+  @media(prefers-reduced-motion:reduce) {
+    html { scroll-behavior:auto!important; }
+    *,*::before,*::after { animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; }
+    .qa-reveal { opacity:1; transform:none; }
+    #hero .hero-enter { opacity:1; transform:none; animation:none; }
+  }
+</style>
+
+
+<style id="internship-credentials-styles">
+  #internships .internship-card {
+    position:relative; overflow:hidden; background:#1a1b22;
+    border:1px solid #33343c; border-radius:16px; padding:clamp(20px,3vw,30px);
+    transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease;
+  }
+  #internships .internship-card:hover {
+    transform:translateY(-5px); border-color:rgba(178,247,70,.6);
+    box-shadow:0 16px 38px rgba(0,0,0,.24),0 0 24px rgba(178,247,70,.06);
+  }
+  #internships .internship-link {
+    display:inline-flex; align-items:center; gap:8px; width:fit-content;
+    padding:10px 14px; border:1px solid rgba(178,247,70,.4); border-radius:9px;
+    color:#b2f746; background:rgba(178,247,70,.07);
+    font:600 .78rem "Space Grotesk",sans-serif; letter-spacing:.04em;
+    text-transform:uppercase; transition:all .25s ease;
+  }
+  #internships .internship-link:hover { color:#12131a; background:#b2f746; }
+  #internships .certificate-preview {
+    display:block; width:100%; max-height:290px; object-fit:contain;
+    object-position:center; background:#0d0e15; border:1px solid #33343c;
+    border-radius:10px; padding:8px; margin:18px 0;
+  }
+  @media(prefers-reduced-motion:reduce) {
+    #internships .internship-card { transition:none; }
+    #internships .internship-card:hover { transform:none; }
+  }
+</style>
+
+</head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- <div class="qa-loader" id="qaInitialLoader" role="status" aria-live="polite" aria-label="Initializing portfolio">
+  <div class="qa-loader-panel">
+    <div class="qa-loader-top">
+      <span>SYS.BOOT / 01</span>
+    </div>
+    <div class="qa-loader-terminal" aria-label="Portfolio initialization log">
+      <div class="qa-loader-line" data-step="0"><span class="status">[01]</span><span>INITIALIZING QA ENVIRONMENT...</span></div>
+      <div class="qa-loader-line" data-step="1"><span class="status">[02]</span><span>LOADING TESTING MODULES...</span></div>
+      <div class="qa-loader-line" data-step="2"><span class="status">[03]</span><span>INITIALIZING AUTOMATION FRAMEWORK...</span></div>
+      <div class="qa-loader-line" data-step="3"><span class="status">[04]</span><span>CONNECTING API TESTING MODULES...</span></div>
+      <div class="qa-loader-line" data-step="4"><span class="status">[05]</span><span>LOADING PROFESSIONAL EXPERIENCE...</span></div>
+      <div class="qa-loader-line" data-step="5"><span class="status">[06]</span><span>VERIFYING PORTFOLIO COMPONENTS...</span></div>
+      <div class="qa-loader-line" data-step="6"><span class="status">[07]</span><span>SYSTEM READY.</span></div>
+    </div>
+    <div class="qa-progress-meta"><span>INITIALIZATION PROGRESS</span><strong id="qaLoaderPercent">0%</strong></div>
+    <div class="qa-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="qaLoaderProgress"><div class="qa-progress-fill" id="qaLoaderFill"></div></div>
+    <div class="qa-loader-foot"><span><span style="color:#B2F746">●</span> Secure session</span><span id="qaLoaderState">Running diagnostics</span></div>
+    <div class="qa-loader-scan" aria-hidden="true"></div>
+  </div>
+</div> -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/85 backdrop-blur-xl border-b border-surface-variant"><div class="h-16 max-w-7xl mx-auto px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><a class="flex items-center gap-space-xs group" href="#hero"><span class="font-headline-md text-headline-md text-primary tracking-tight">Nandhini S</span><span class="relative flex h-2 w-2 ml-space-xs"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-fixed"></span></span></a></div><nav class="hidden xl:flex items-center gap-space-md" data-active-classes="text-secondary font-headline-md"><a aria-current="page" class="uppercase tracking-wider transition-colors text-secondary font-headline-md" data-path="overview" href="#hero">Home</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="about" href="#about">About</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="experience" href="#experience">Experience</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="projects" href="#projects">Projects</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="skills" href="#skills">Skills</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="research" href="#research">Research</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="education" href="#education">Education</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="internships" href="#internships">Internships</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="achievements" href="#achievements">Achievements</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#contact">Contact</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-wider px-space-md py-space-sm rounded-lg bg-surface-container-low border border-secondary-fixed text-secondary-fixed hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all shadow-[0_0_15px_rgba(188,245,55,0.15)]" data-path="resume" href="https://drive.google.com/file/d/1UYMlqrJCdYLk8OSxsUWBbtSTuEIs6deY/view?usp=drivesdk"><span>View Resume</span><span class="material-symbols-outlined text-[16px]">north_east</span></a><img alt="Profile" class="w-8 h-8 rounded-full object-cover border border-surface-variant" src="./assets/nandhini-profile.jpg"><button aria-label="Toggle Mobile Menu" class="xl:hidden p-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined">menu</span></button></div></div><div id="mobile-menu" class="hidden xl:hidden fixed top-16 left-0 right-0 z-40 bg-[#121214]/95 backdrop-blur-xl border-b border-[#27272A] p-5"><nav class="grid grid-cols-2 gap-4 text-xs uppercase tracking-widest"><a class="mobile-menu-link py-2 text-[#A1A1AA] hover:text-[#C5FF41]" href="#hero">Home</a><a class="mobile-menu-link py-2 text-[#A1A1AA] hover:text-[#C5FF41]" href="#about">About</a><a class="mobile-menu-link py-2 text-[#A1A1AA] hover:text-[#C5FF41]" href="#experience">Experience</a><a class="mobile-menu-link py-2 text-[#A1A1AA] hover:text-[#C5FF41]" href="#projects">Projects</a><a class="mobile-menu-link py-2 text-[#A1A1AA] hover:text-[#C5FF41]" href="#skills">Skills</a><a class="mobile-menu-link py-2 text-[#A1A1AA] hover:text-[#C5FF41]" href="#research">Research</a><a class="mobile-menu-link py-2 text-[#A1A1AA] hover:text-[#C5FF41]" href="#education">Education</a><a class="mobile-menu-link py-2 text-[#A1A1AA] hover:text-[#C5FF41]" href="#internships">Internships</a><a class="mobile-menu-link py-2 text-[#A1A1AA] hover:text-[#C5FF41]" href="#achievements">Achievements</a><a class="mobile-menu-link py-2 text-[#A1A1AA] hover:text-[#C5FF41]" href="#contact">Contact</a></nav></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-4rem)]"><div class="flex flex-col w-full">
+<!-- Subtle Ambient Top Halo -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[720px] h-[360px] bg-secondary-fixed/10 blur-[130px] rounded-full pointer-events-none"></div>
+<!-- 1. HERO SECTION (#hero) -->
+<section class="relative max-w-7xl mx-auto px-gutter pt-space-xl pb-space-xl lg:py-space-xl" id="hero">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Hero Left Column -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg hero-enter">
+<!-- Monospace Technical Badge -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container border border-surface-variant w-fit shadow-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed opacity-80"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-fixed"></span>
+</span>
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">Software QA &amp; R&amp;D Professional</span>
+</div>
+<!-- Professional Name & Headline -->
+<div class="flex flex-col gap-space-xs">
+  <p class="font-headline-xl text-headline-xl text-secondary tracking-tight uppercase">NANDHINI SENTHILKUMAR</p>
+  <h1 class="font-headline-md text-headline-md text-primary tracking-tight">SOFTWARE TEST LEAD</h1>
+  <p class="font-headline-lg text-headline-lg text-secondary-fixed uppercase tracking-wider">ISTQB® CTFL 4.0 CERTIFIED</p>
+</div>
+<!-- Hero Statement -->
+<h2 class="font-display-hero text-display-hero text-primary tracking-tight">
+            Breaking Bugs.<br>
+<span class="text-secondary-fixed inline-block">Building Better Experiences.</span>
+</h2>
+<!-- Body Copy -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+            Software Tester specializing in quality assurance, product research, requirement analysis, and cross-platform application testing. Passionate about engineering reliable, user-focused software through rigorous observability.
+          </p>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-secondary-fixed text-on-secondary-fixed font-label-code text-label-code uppercase tracking-wider font-semibold shadow-[0_0_24px_rgba(188,245,55,0.35)] hover:shadow-[0_0_32px_rgba(188,245,55,0.55)] hover:scale-[1.02] transition-all" href="#projects">
+<span>Explore My Work</span>
+<span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code uppercase tracking-wider hover:border-secondary-fixed hover:text-secondary-fixed transition-all" href="https://drive.google.com/file/d/1UYMlqrJCdYLk8OSxsUWBbtSTuEIs6deY/view?usp=drivesdk" rel="noopener noreferrer" target="_blank">
+<span>Download Resume</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a>
+</div>
+<!-- Social / Telemetry Channels -->
+<div class="flex items-center gap-space-md pt-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant/70">Telemetry Nodes:</span>
+<div class="flex items-center gap-space-sm">
+<a aria-label="LinkedIn Profile" class="flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container-low border border-surface-variant text-on-surface-variant hover:text-secondary-fixed hover:border-secondary-fixed transition-colors" href="https://www.linkedin.com/in/nandhini-senthilkumar-291427276/" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">share</span>
+<span class="font-label-code text-label-code">LinkedIn</span>
+</a>
+<a aria-label="GitHub Repositories" class="flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container-low border border-surface-variant text-on-surface-variant hover:text-secondary-fixed hover:border-secondary-fixed transition-colors" href="https://github.com/nandhini7762" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+<span class="font-label-code text-label-code">GitHub</span>
+</a>
+<a aria-label="Email Transmission" class="flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container-low border border-surface-variant text-on-surface-variant hover:text-secondary-fixed hover:border-secondary-fixed transition-colors" href="mailto:nandhinisenthilkumar7736@gmail.com">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+<span class="font-label-code text-label-code">Direct Mail</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Hero Right Column: High-Tech Portrait Framing -->
+<div class="lg:col-span-5 relative flex justify-center items-center hero-enter">
+<div class="relative w-full max-w-[420px] aspect-square portrait-frame">
+<!-- Glow Rim Accent -->
+<div class="absolute inset-0 rounded-3xl bg-gradient-to-tr from-secondary-fixed/20 via-transparent to-secondary-fixed/10 filter blur-xl"></div>
+<!-- Portrait Container -->
+<div class="relative w-full h-full rounded-3xl overflow-hidden border border-surface-variant bg-surface-container-low shadow-[0_0_50px_rgba(188,245,55,0.15)] flex items-center justify-center p-2">
+<img class="w-full h-full object-cover rounded-2xl filter contrast-[1.05]" data-alt="Professional high-resolution editorial portrait of Nandhini Senthilkumar, an Indian woman software tester in dark navy blazer and silk blouse, smiling warmly with sharp studio rim lighting and faint cybernetic neon lime ambient highlights against a textured deep charcoal background." src="./assets/nandhini-profile.jpg">
+<div class="absolute inset-0 rounded-2xl bg-gradient-to-t from-surface via-transparent to-transparent opacity-40"></div>
+</div>
+<!-- Floating Telemetry Glass Card 1 (Top Left) -->
+<div class="absolute -top-4 -left-4 sm:-left-6 backdrop-blur-xl bg-surface-container/90 border border-surface-variant rounded-xl p-space-sm shadow-xl flex items-center gap-space-sm profile-telemetry-blink profile-telemetry-delay-1">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div>
+<p class="font-label-code text-label-code text-primary uppercase font-bold tracking-wider">QA &amp; Verification</p>
+<p class="font-label-sm text-label-sm text-secondary-fixed">Quality Delivery</p>
+</div>
+</div>
+<!-- Floating Telemetry Glass Card 2 (Bottom Left) -->
+<div class="absolute -bottom-6 -left-2 sm:-left-4 backdrop-blur-xl bg-surface-container/90 border border-surface-variant rounded-xl p-space-sm shadow-xl flex items-center gap-space-sm profile-telemetry-blink profile-telemetry-delay-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">biotech</span>
+</div>
+<div>
+<p class="font-label-code text-label-code text-primary uppercase font-bold tracking-wider">Product R&amp;D</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Requirement &amp; Logic Synthesis</p>
+</div>
+</div>
+<!-- Floating Telemetry Glass Card 3 (Right Center) -->
+<div class="absolute top-1/2 -right-4 sm:-right-6 -translate-y-1/2 backdrop-blur-xl bg-surface-container/90 border border-secondary-fixed/40 rounded-xl p-space-sm shadow-[0_0_20px_rgba(188,245,55,0.15)] flex items-center gap-space-sm profile-telemetry-blink profile-telemetry-delay-3">
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed/20 flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</div>
+<div>
+<p class="font-headline-md text-headline-md text-primary font-bold leading-tight">50+</p>
+<p class="font-label-sm text-label-sm text-secondary-fixed">Projects Audited</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Technical Marquee Telemetry Strip -->
+<div class="w-full bg-surface-container-lowest border-y border-surface-variant py-space-sm overflow-hidden whitespace-nowrap">
+
+  <div class="skills-marquee-track select-none">
+
+    <!-- First Set -->
+    <div class="skills-marquee-group">
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Manual Testing
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Functional &amp; UI Testing
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Regression Analysis
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Performance Testing (Apache JMeter)
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Product &amp; Competitor R&amp;D
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Playwright Automation
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Requirement Engineering
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Cross-Platform Verification
+      </span>
+
+    </div>
+    
+
+    <!-- Duplicate Set for Continuous Scrolling -->
+    <div class="skills-marquee-group" aria-hidden="true">
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Manual Testing
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Functional &amp; UI Testing
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Regression Analysis
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Performance Testing (Apache JMeter)
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Product &amp; Competitor R&amp;D
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Playwright Automation
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Requirement Engineering
+      </span>
+
+      <span class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-widest text-on-surface-variant">
+        <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+        Cross-Platform Verification
+      </span>
+
+    </div>
+
+  </div>
+</div>
+
+</div>
+</div>
+</div>
+<!-- 2. ABOUT ME SECTION (#about) -->
+<section class="w-full py-space-xl border-b border-surface-variant bg-surface" id="about">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">[ 01 / ABOUT ]</span>
+<div class="w-12 h-px bg-surface-variant"></div>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">A little about me.</h2>
+</div>
+<!-- /* <a class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-wider text-secondary-fixed hover:underline" href="#contact">
+<span>More About Me (Full Dossier)</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a> */ -->
+</div>
+
+
+<!-- Narrative & Architecture Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<div class="lg:col-span-5 bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm text-secondary-fixed">
+<span class="material-symbols-outlined">cognition</span>
+<span class="font-label-code text-label-code uppercase tracking-wider">Operational Philosophy</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Software QA &amp; R&amp;D professional with demonstrated expertise in manual testing, product research, requirement analysis, and project coordination across iOS, Android, Flutter, Web, and Desktop applications.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Skilled in functional, UI, regression, end-to-end, and performance testing, along with squad management, task allocation, progress monitoring, and reporting. Experienced in handling multiple parallel projects across diverse domains, ensuring absolute software integrity and timely deployment.
+          </p>
+<!-- SVG Radar Scope Visual Micro-Graphic -->
+<div class="p-space-md rounded-lg bg-surface-container-low border border-surface-variant/60 flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<svg class="w-8 h-8 text-secondary-fixed animate-spin" fill="none" stroke="currentColor" stroke-width="1.5" style="animation-duration: 12s;" viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="10" stroke-opacity="0.3"></circle>
+<path d="M12 2a10 10 0 0 1 10 10"></path>
+<circle cx="12" cy="12" r="4" stroke-opacity="0.5"></circle>
+</svg>
+<div>
+<p class="font-label-code text-label-code text-primary">STATUS MONITOR</p>
+<p class="font-label-sm text-label-sm text-secondary-fixed">100% Quality Conformance</p>
+</div>
+</div>
+<!-- <span class="font-label-code text-label-code text-on-surface-variant">ACTIVE_NODE</span> -->
+</div>
+</div>
+<!-- 4 Grid Highlight Cards -->
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Card 1 -->
+<div class="bg-surface-container-low p-space-lg rounded-xl border border-surface-variant hover:border-secondary-fixed/50 transition-all flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary-fixed group-hover:bg-secondary-fixed group-hover:text-on-secondary-fixed transition-colors">
+<span class="material-symbols-outlined">devices</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">Cross-Platform Testing</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Extensive test validation across iOS, Android, Flutter, responsive Web, and Native Desktop application frameworks.
+              </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed pt-space-md">01 / PLATFORMS</span>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-low p-space-lg rounded-xl border border-surface-variant hover:border-secondary-fixed/50 transition-all flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary-fixed group-hover:bg-secondary-fixed group-hover:text-on-secondary-fixed transition-colors">
+<span class="material-symbols-outlined">query_stats</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">Product &amp; Competitor R&amp;D</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                In-depth competitor intelligence benchmarking, feature feasibility assessment, and product roadmap requirement formulation.
+              </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed pt-space-md">02 / RESEARCH</span>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-low p-space-lg rounded-xl border border-surface-variant hover:border-secondary-fixed/50 transition-all flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary-fixed group-hover:bg-secondary-fixed group-hover:text-on-secondary-fixed transition-colors">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">Team Coordination</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Tactical resource allocation, daily standup management, sprint tracking, and milestone delivery oversight across cross-functional units.
+              </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed pt-space-md">03 / LEADERSHIP</span>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-low p-space-lg rounded-xl border border-surface-variant hover:border-secondary-fixed/50 transition-all flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary-fixed group-hover:bg-secondary-fixed group-hover:text-on-secondary-fixed transition-colors">
+<span class="material-symbols-outlined">schema</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">Requirement Analysis</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Authoring functional specifications, user story acceptance criteria, workflow mapping, and test matrix formulation.
+              </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed pt-space-md">04 / SPECIFICATION</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. EXPERIENCE SECTION (#experience) -->
+<section class="w-full py-space-xl bg-surface-container-lowest border-b border-surface-variant" id="experience">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">[ 02 / EXPERIENCE ]</span>
+<div class="w-12 h-px bg-surface-variant"></div>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">Professional Track Record</h2>
+</div>
+<!-- <a class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-wider text-secondary-fixed hover:underline" href="#contact">
+<span>View Experience Documents</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a> -->
+</div>
+<!-- Experience Role Card -->
+<div class="p-space-lg rounded-2xl bg-surface-container border border-surface-variant mb-space-lg">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md pb-space-md border-b border-surface-variant">
+<div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<h3 class="font-headline-lg text-headline-lg text-primary">Software Test Lead</h3>
+<span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-secondary-fixed/20 border border-secondary-fixed/40 text-secondary-fixed font-label-code text-label-code">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-ping"></span>
+                ACTIVE / PRESENT
+              </span>
+</div>
+<p class="font-body-lg text-body-lg text-secondary-fixed mt-space-xs font-medium">Skyraan Technologies (OPC) Pvt. Ltd.</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-space-xs mt-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+              Coimbatore, Tamil Nadu, India • June 2025 – Present
+            </p>
+</div>
+<!-- /* <div class="flex items-center gap-space-sm">
+<span class="font-label-code text-label-code text-on-surface-variant uppercase tracking-wider bg-surface-container-high px-space-md py-space-sm rounded-lg border border-surface-variant">
+              DOMAIN: ENTERPRISE &amp; CONSUMER QA
+            </span>
+</div> */ -->
+</div>
+
+<!-- 4 Execution Pillars -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md mt-space-lg">
+<!-- Pillar 1: Testing -->
+<div class="bg-surface-container-low p-space-md rounded-xl border border-surface-variant flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">bug_report</span>
+<span class="font-label-code text-label-code font-bold uppercase tracking-wider">Verification &amp; Performance</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Conducted exhaustive Functional, UI, Regression, End-to-End, and Performance testing using Apache JMeter. Rigorously detected, documented, and triaged critical defects and crash reports. Actively upskilling in modern Playwright automation with JavaScript.
+            </p>
+</div>
+<!-- Pillar 2: Research & Development -->
+<div class="bg-surface-container-low p-space-md rounded-xl border border-surface-variant flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">insights</span>
+<span class="font-label-code text-label-code font-bold uppercase tracking-wider">Product R&amp;D</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Spearheaded product, competitor, and feature research to propose high-impact UX enhancements. Designed interactive functional workflows, edge-case trees, and detailed software requirement documents (FRDs).
+            </p>
+</div>
+<!-- Pillar 3: Management -->
+<div class="bg-surface-container-low p-space-md rounded-xl border border-surface-variant flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">account_tree</span>
+<span class="font-label-code text-label-code font-bold uppercase tracking-wider">Squad Management</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Orchestrated daily team coordination and task allocation via Agile frameworks. Maintained continuous progress monitoring, authored daily status digests, and presented weekly executive progress telemetry.
+            </p>
+</div>
+<!-- Pillar 4: Support -->
+<div class="bg-surface-container-low p-space-md rounded-xl border border-surface-variant flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+<span class="font-label-code text-label-code font-bold uppercase tracking-wider">Release Support &amp; Telemetry</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Conducted active customer feedback analytics, real-time crash triage, bug prioritization, and on-call release deployment support to guarantee frictionless production cutovers.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==========================================
+     PROFESSIONAL PROJECTS & EXPERIENCE
+=========================================== -->
+
+<style>
+#professional-projects {
+  --qa-accent: #b2f746;
+  --qa-muted: #c3c9af;
+  padding: 76px 24px;
+  color: #e3e1ec;
+  background: #0d0e15;
+  scroll-margin-top: 90px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+#professional-projects::before,
+#professional-projects::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: .10;
+  pointer-events: none;
+  z-index: -1;
+  background: #b2f746;
+  animation: qa-ambient-drift 18s ease-in-out infinite alternate;
+}
+#professional-projects::before { top: -220px; left: -170px; }
+#professional-projects::after { right: -220px; bottom: -240px; animation-delay: -8s; }
+#professional-projects * { box-sizing: border-box; }
+#professional-projects .qa-shell {
+  width: min(100%, 1280px);
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 52px);
+  position: relative;
+  border: 1px solid #33343c;
+  border-radius: 24px;
+  background: linear-gradient(145deg, rgba(26,27,34,.98), rgba(18,19,26,.98));
+  box-shadow: 0 24px 80px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.025);
+}
+#professional-projects .qa-heading {
+  text-align: center;
+  margin: 0 auto 38px;
+  max-width: 820px;
+}
+#professional-projects .qa-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--qa-accent);
+  font: 700 .76rem/1.2 "Space Grotesk", sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+#professional-projects .qa-eyebrow::before,
+#professional-projects .qa-eyebrow::after {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--qa-accent));
+}
+#professional-projects .qa-eyebrow::after { transform: rotate(180deg); }
+#professional-projects .qa-heading h2 {
+  color: #e3e1ec;
+  font: 600 clamp(2rem, 4vw, 3rem)/1.15 "Space Grotesk", sans-serif;
+  letter-spacing: -.03em;
+  margin: 14px 0;
+}
+#professional-projects .qa-heading p {
+  color: var(--qa-muted);
+  max-width: 720px;
+  margin: auto;
+  line-height: 1.8;
+}
+#professional-projects .qa-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  max-width: 1050px;
+  margin: 35px auto;
+}
+#professional-projects .qa-highlight {
+  position: relative;
+  overflow: hidden;
+  padding: 22px 18px;
+  text-align: center;
+  border: 1px solid #33343c;
+  background: #1a1b22;
+  border-radius: 14px;
+  transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+#professional-projects .qa-highlight::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #b2f746, transparent);
+  transform: translateX(-100%);
+  transition: transform .65s ease;
+}
+#professional-projects .qa-highlight:hover {
+  transform: translateY(-5px);
+  border-color: rgba(178,247,70,.55);
+  box-shadow: 0 12px 34px rgba(178,247,70,.08);
+}
+#professional-projects .qa-highlight:hover::before { transform: translateX(0); }
+#professional-projects .qa-highlight strong {
+  display: block;
+  color: var(--qa-accent);
+  font: 600 1.12rem "Space Grotesk", sans-serif;
+  margin-bottom: 7px;
+}
+#professional-projects .qa-highlight span { color: var(--qa-muted); font-size: .85rem; }
+#professional-projects .qa-tools { max-width: 1150px; margin: 40px auto 25px; }
+#professional-projects .qa-search {
+  width: 100%;
+  padding: 15px 18px;
+  color: #e3e1ec;
+  background: #12131a;
+  border: 1px solid #33343c;
+  border-radius: 10px;
+  font: 400 15px "Inter", sans-serif;
+  outline: none;
+  margin-bottom: 18px;
+  transition: border-color .25s, box-shadow .25s, background .25s;
+}
+#professional-projects .qa-search::placeholder { color: #8d937b; }
+#professional-projects .qa-search:focus {
+  border-color: var(--qa-accent);
+  box-shadow: 0 0 0 3px rgba(178,247,70,.10), 0 0 24px rgba(178,247,70,.07);
+  background: #161720;
+}
+#professional-projects .qa-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+}
+#professional-projects .qa-filter {
+  padding: 9px 15px;
+  color: var(--qa-muted);
+  background: #12131a;
+  border: 1px solid #33343c;
+  border-radius: 30px;
+  cursor: pointer;
+  font: 500 .78rem "Space Grotesk", sans-serif;
+  transition: color .25s, background .25s, border-color .25s, transform .25s, box-shadow .25s;
+}
+#professional-projects .qa-filter:hover { transform: translateY(-2px); border-color: var(--qa-accent); color: var(--qa-accent); }
+#professional-projects .qa-filter.active {
+  color: #12131a;
+  background: var(--qa-accent);
+  border-color: var(--qa-accent);
+  box-shadow: 0 4px 18px rgba(178,247,70,.18);
+}
+#professional-projects .qa-results {
+  max-width: 1150px;
+  margin: 16px auto;
+  color: var(--qa-muted);
+  font: 400 .82rem "Inter", sans-serif;
+}
+#professional-projects .qa-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1150px;
+  margin: auto;
+  align-items: stretch;
+}
+#professional-projects .qa-card {
+  position: relative;
+  overflow: hidden;
+  padding: 25px;
+  background: #1a1b22;
+  border: 1px solid #33343c;
+  border-radius: 16px;
+  min-width: 0;
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .55s ease, transform .55s cubic-bezier(.2,.75,.25,1), border-color .3s, box-shadow .3s, background .3s;
+}
+#professional-projects .qa-card.is-visible { opacity: 1; transform: translateY(0); }
+#professional-projects .qa-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 18px;
+  right: 18px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(178,247,70,.65), transparent);
+  opacity: 0;
+  transition: opacity .3s;
+}
+#professional-projects .qa-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(178,247,70,.65);
+  background: #1e1f26;
+  box-shadow: 0 16px 38px rgba(0,0,0,.25), 0 0 26px rgba(178,247,70,.055);
+}
+#professional-projects .qa-card:hover::after { opacity: 1; }
+#professional-projects .qa-card[hidden] { display: none !important; }
+#professional-projects .qa-label {
+  display: inline-block;
+  color: var(--qa-accent);
+  font: 700 .7rem "Space Grotesk", sans-serif;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 13px;
+}
+#professional-projects .qa-card h3 {
+  color: #e3e1ec;
+  font: 600 1.22rem/1.35 "Space Grotesk", sans-serif;
+  margin: 0 0 10px;
+}
+#professional-projects .qa-card p { color: var(--qa-muted); line-height: 1.7; font-size: .9rem; }
+#professional-projects .qa-tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 15px 0; }
+#professional-projects .qa-tags span {
+  padding: 6px 10px;
+  border: 1px solid rgba(178,247,70,.14);
+  border-radius: 20px;
+  background: rgba(178,247,70,.07);
+  color: var(--qa-accent);
+  font: 500 .7rem "Inter", sans-serif;
+}
+#professional-projects .qa-card details {
+  border-top: 1px solid #33343c;
+  padding-top: 14px;
+  margin-top: 15px;
+}
+#professional-projects .qa-card summary {
+  color: var(--qa-accent);
+  font: 600 .86rem "Inter", sans-serif;
+  cursor: pointer;
+  list-style: none;
+}
+#professional-projects .qa-card summary::-webkit-details-marker { display: none; }
+#professional-projects .qa-card summary::after { content: "+"; float: right; font-size: 1.1rem; transition: transform .25s; }
+#professional-projects .qa-card details[open] summary::after { content: "−"; transform: rotate(180deg); }
+#professional-projects .qa-list {
+  padding-left: 20px;
+  color: #c3c9af;
+  line-height: 1.85;
+  font-size: .86rem;
+  margin-top: 13px;
+}
+#professional-projects .qa-list li::marker { color: var(--qa-accent); }
+#professional-projects .qa-role {
+  margin-top: 17px;
+  padding: 12px 14px;
+  background: rgba(178,247,70,.055);
+  border: 1px solid rgba(178,247,70,.10);
+  border-left: 2px solid var(--qa-accent);
+  border-radius: 9px;
+  color: #c3c9af;
+  font-size: .82rem;
+  line-height: 1.6;
+}
+#professional-projects .qa-empty { display: none; text-align: center; padding: 35px; color: var(--qa-muted); }
+#professional-projects .qa-empty.show { display: block; animation: qa-fade-in .3s ease both; }
+@keyframes qa-fade-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes qa-ambient-drift { from { transform: translate3d(0,0,0) scale(.9); } to { transform: translate3d(70px,45px,0) scale(1.12); } }
+@media(max-width: 760px) {
+  #professional-projects { padding: 48px 14px; }
+  #professional-projects .qa-shell { padding: 25px 16px; border-radius: 18px; }
+  #professional-projects .qa-grid { grid-template-columns: 1fr; }
+  #professional-projects .qa-highlights { grid-template-columns: 1fr; }
+  #professional-projects .qa-card { padding: 21px; }
+}
+@media(prefers-reduced-motion: reduce) {
+  #professional-projects *, #professional-projects *::before, #professional-projects *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  #professional-projects .qa-card { opacity: 1; transform: none; }
+}
+
+#professional-projects .qa-project-dropdown {
+  max-width: 1150px;
+  margin: 34px auto 0;
+  border: 1px solid #33343c;
+  border-radius: 16px;
+  background: rgba(13,14,21,.72);
+  overflow: hidden;
+  transition: border-color .3s ease, box-shadow .3s ease;
+}
+#professional-projects .qa-project-dropdown:hover,
+#professional-projects .qa-project-dropdown[open] {
+  border-color: rgba(178,247,70,.48);
+  box-shadow: 0 10px 34px rgba(0,0,0,.18), 0 0 22px rgba(178,247,70,.045);
+}
+#professional-projects .qa-project-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px 24px;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+#professional-projects .qa-project-toggle::-webkit-details-marker { display: none; }
+#professional-projects .qa-toggle-copy { display: flex; flex-direction: column; gap: 5px; }
+#professional-projects .qa-toggle-copy strong {
+  color: #b2f746;
+  font: 600 1rem "Space Grotesk", sans-serif;
+}
+#professional-projects .qa-toggle-copy small {
+  color: #c3c9af;
+  font: 400 .82rem/1.5 "Inter", sans-serif;
+}
+#professional-projects .qa-toggle-icon {
+  display: grid; place-items: center; flex: 0 0 34px; height: 34px;
+  border: 1px solid rgba(178,247,70,.4); border-radius: 50%;
+  color: #b2f746; font: 400 1.35rem/1 "Inter", sans-serif;
+  transition: transform .3s ease, background .3s ease, color .3s ease;
+}
+#professional-projects .qa-project-dropdown[open] .qa-toggle-icon {
+  transform: rotate(45deg); background: #b2f746; color: #12131a;
+}
+#professional-projects .qa-project-content {
+  padding: 0 22px 24px;
+  animation: qa-fade-in .35s ease both;
+}
+#professional-projects .qa-project-content .qa-tools { margin-top: 18px; }
+@media(max-width: 600px) {
+  #professional-projects .qa-project-toggle { padding: 17px; }
+  #professional-projects .qa-project-content { padding: 0 12px 16px; }
+  #professional-projects .qa-toggle-copy small { font-size: .75rem; }
+}
+</style>
+
+<section id="professional-projects">
+  <div class="qa-shell">
+
+  <div class="qa-heading">
+    <span class="qa-eyebrow">Industry Experience</span>
+    <h2>Professional Projects & Experience</h2>
+    <p>
+      My professional experience in software testing, mobile and web
+      applications, product research and development, feature validation,
+      design testing and cross-project support.
+    </p>
+  </div>
+
+  <div class="qa-highlights">
+    <div class="qa-highlight">
+      <strong>Mobile Applications</strong>
+      <span>Android · iOS · Flutter</span>
+    </div>
+    <div class="qa-highlight">
+      <strong>Web Applications</strong>
+      <span>Functional & Performance Testing</span>
+    </div>
+    <div class="qa-highlight">
+      <strong>Product R&D</strong>
+      <span>Research · Requirements · Features</span>
+    </div>
+  </div>
+
+  <details class="qa-project-dropdown">
+    <summary class="qa-project-toggle">
+      <span class="qa-toggle-copy">
+        <strong>Explore Professional Projects</strong>
+        <small>Open to view project details, testing activities and responsibilities</small>
+      </span>
+      <span class="qa-toggle-icon" aria-hidden="true">+</span>
+    </summary>
+    <div class="qa-project-content">
+  <div class="qa-tools">
+    <input
+      type="search"
+      id="qaProjectSearch"
+      class="qa-search"
+      placeholder="Search projects, features or platforms..."
+      aria-label="Search professional projects"
+    >
+
+    <div class="qa-filters">
+      <button class="qa-filter active" data-filter="all">All Projects</button>
+      <button class="qa-filter" data-filter="completed">Completed</button>
+      <button class="qa-filter" data-filter="rnd">R&D</button>
+      <button class="qa-filter" data-filter="team">Team Support</button>
+      <button class="qa-filter" data-filter="assigned">Assigned</button>
+      <button class="qa-filter" data-filter="design">Design Testing</button>
+      <button class="qa-filter" data-filter="other">Other Work</button>
+    </div>
+  </div>
+
+  <div class="qa-results" id="qaProjectCount" aria-live="polite"></div>
+
+  <div class="qa-grid" id="qaProjectGrid">
+
+    <!-- 1. COMPLETED PROJECTS -->
+
+    <article class="qa-card" data-category="completed">
+      <span class="qa-label">Completed Projects</span>
+      <h3>Bible Applications – iOS</h3>
+      <p>Feature testing and validation of Bible application modules.</p>
+      <div class="qa-tags">
+        <span>iOS</span><span>Mobile Testing</span><span>Feature Testing</span>
+      </div>
+      <details>
+        <summary>View tested features</summary>
+        <ul class="qa-list">
+          <li>Highlight verses by words</li>
+          <li>Search by book, chapter and verse</li>
+          <li>Dictionary from home screen</li>
+          <li>User app activity</li>
+          <li>Bible products</li>
+          <li>Login and sign-up</li>
+          <li>Customer tickets</li>
+          <li>Reels and prayer requests</li>
+          <li>Did You Know</li>
+          <li>Gemini integration</li>
+          <li>Advertisement restriction near churches</li>
+          <li>New home design</li>
+          <li>User searched words mail</li>
+          <li>Common notifications</li>
+          <li>Dream meaning</li>
+          <li>Notification enable/disable</li>
+          <li>Nearby events</li>
+          <li>Commentary module</li>
+          <li>Word search and crossword search</li>
+          <li>Sliding puzzle and jigsaw puzzle</li>
+          <li>Verse Genius</li>
+          <li>Background music and verse video</li>
+          <li>Donation – Type 1 and Type 2</li>
+          <li>Mark as Read quiz</li>
+          <li>Underline verse by words</li>
+          <li>Auto-off screen and eye comfort</li>
+          <li>Paid wallpaper</li>
+          <li>Audio Bible speed control</li>
+          <li>Clear cache for books, music and Audio Bible</li>
+          <li>Alarm</li>
+        </ul>
+      </details>
+      <div class="qa-role">
+        Role: Software testing, feature validation and regression testing.
+      </div>
+    </article>
+
+    <article class="qa-card" data-category="completed">
+      <span class="qa-label">Completed Projects</span>
+      <h3>Bible Applications – Android</h3>
+      <p>Testing of Bible reading, interactive games and application features.</p>
+      <div class="qa-tags">
+        <span>Android</span><span>Mobile Testing</span>
+      </div>
+      <details>
+        <summary>View tested features</summary>
+        <ul class="qa-list">
+          <li>Word search</li>
+          <li>Crossword search</li>
+          <li>Sliding puzzle</li>
+          <li>Jigsaw puzzle</li>
+          <li>Verse Genius</li>
+          <li>Verse video</li>
+          <li>Mark as Read quiz</li>
+          <li>Underline verse by words</li>
+          <li>Auto-off screen</li>
+          <li>Eye comfort</li>
+          <li>Paid wallpaper</li>
+          <li>Audio Bible speed control</li>
+          <li>Clear cache – books, background music and Audio Bible</li>
+        </ul>
+      </details>
+      <div class="qa-role">
+        Role: Android application testing and feature verification.
+      </div>
+    </article>
+
+    <article class="qa-card" data-category="completed">
+      <span class="qa-label">Completed Projects</span>
+      <h3>Flutter Bible Lite</h3>
+      <p>Testing and validation of the Flutter-based Bible application.</p>
+      <div class="qa-tags">
+        <span>Flutter</span><span>Mobile Testing</span>
+      </div>
+      <div class="qa-role">
+        Role: Application testing and closed testing support.
+      </div>
+    </article>
+
+    <article class="qa-card" data-category="completed">
+      <span class="qa-label">Completed Projects</span>
+      <h3>Thirukkural</h3>
+      <p>Cross-platform application testing.</p>
+      <div class="qa-tags">
+        <span>Android</span><span>iOS</span><span>Flutter</span>
+      </div>
+      <div class="qa-role">Role: Cross-platform testing.</div>
+    </article>
+
+    <article class="qa-card" data-category="completed">
+      <span class="qa-label">Completed Projects</span>
+      <h3>Dutify</h3>
+      <p>Application testing across multiple platforms.</p>
+      <div class="qa-tags">
+        <span>Android</span><span>iOS</span><span>Flutter</span>
+      </div>
+      <div class="qa-role">Role: Mobile application testing.</div>
+    </article>
+
+    <article class="qa-card" data-category="completed">
+      <span class="qa-label">Completed Projects</span>
+      <h3>Influencer Application</h3>
+      <p>Testing of an influencer application across multiple platforms.</p>
+      <div class="qa-tags">
+        <span>Android</span><span>iOS</span><span>Flutter</span>
+      </div>
+      <div class="qa-role">Role: Application testing and validation.</div>
+    </article>
+
+    <article class="qa-card" data-category="completed">
+      <span class="qa-label">Completed Projects</span>
+      <h3>Exam Management System</h3>
+      <p>Performance testing of the exam management system.</p>
+      <div class="qa-tags">
+        <span>Web</span><span>Apache JMeter</span>
+      </div>
+      <div class="qa-role">Role: Performance testing.</div>
+    </article>
+
+    <article class="qa-card" data-category="completed">
+      <span class="qa-label">Completed Projects</span>
+      <h3>Public Helpline</h3>
+      <p>Android application testing and feature verification.</p>
+      <div class="qa-tags"><span>Android</span></div>
+      <div class="qa-role">Role: Application testing.</div>
+    </article>
+
+    <article class="qa-card" data-category="completed">
+      <span class="qa-label">Completed Projects</span>
+      <h3>Kids Drawing Application</h3>
+      <p>Application testing across mobile platforms.</p>
+      <div class="qa-tags"><span>Android</span><span>iOS</span></div>
+      <div class="qa-role">Role: Mobile application testing.</div>
+    </article>
+
+    <!-- 2. R&D -->
+
+    <article class="qa-card" data-category="rnd">
+      <span class="qa-label">Research & Development</span>
+      <h3>Product & Feature R&D</h3>
+      <p>Researching application ideas, new features and product improvements.</p>
+      <div class="qa-tags">
+        <span>Product Research</span><span>Feature R&D</span>
+      </div>
+      <details>
+        <summary>View R&D projects</summary>
+        <ul class="qa-list">
+          <li>Church Management Software</li>
+          <li>Bible Games</li>
+          <li>New Bible Features – multiple iterations</li>
+          <li>Freelancer Website</li>
+          <li>Donation Module for iOS</li>
+          <li>Angelus Module for iOS</li>
+          <li>Kids App R&D</li>
+          <li>Political App R&D</li>
+          <li>Bible Books as Modules</li>
+          <li>Banner Maker</li>
+          <li>Politician App</li>
+          <li>Quran App</li>
+          <li>Minbuk</li>
+          <li>Vidukathaigal</li>
+          <li>Thirukkural</li>
+          <li>Docxify</li>
+          <li>Mugaam</li>
+          <li>App Update R&D</li>
+        </ul>
+      </details>
+      <div class="qa-role">
+        Role: Product research, requirement analysis and feature exploration.
+      </div>
+    </article>
+
+    <article class="qa-card" data-category="rnd">
+      <span class="qa-label">Product R&D</span>
+      <h3>Additional Bible Features</h3>
+      <p>Exploration of additional modules and user experience features.</p>
+      <details>
+        <summary>View feature list</summary>
+        <ul class="qa-list">
+          <li>Worship Songs</li>
+          <li>Birthday Wishes</li>
+          <li>Gospels and Psalms</li>
+          <li>Notification Sounds</li>
+          <li>Daily Mass Reading</li>
+          <li>Fasting Tracker</li>
+          <li>Daily Prayer Reminder</li>
+          <li>Reading Plans as Audio – Text to Speech</li>
+          <li>Music with Audio Bible playback</li>
+          <li>Church Father Module</li>
+          <li>App Guide</li>
+          <li>Introduction to Each Bible Book</li>
+          <li>Eye Comfort Level Changes</li>
+          <li>Enable/Disable text-related reading features</li>
+          <li>Share Did You Know as Image</li>
+          <li>Audio for Daily Mass Reading</li>
+          <li>Bible Reading Tracker</li>
+          <li>Church Mass Time</li>
+          <li>Bible Character Explorer</li>
+          <li>Nearby Events and Church Father Connectivity</li>
+          <li>Lock Screen Widget</li>
+          <li>Bible Games as a Separate App</li>
+          <li>Survey Activities</li>
+        </ul>
+      </details>
+      <div class="qa-role">
+        Role: Feature exploration and product research.
+      </div>
+    </article>
+
+    <!-- 3. TEAM SUPPORT -->
+
+    <article class="qa-card" data-category="team">
+      <span class="qa-label">Team Project Support</span>
+      <h3>Cross-Project Team Support</h3>
+      <p>Supporting team members across different application projects.</p>
+      <details>
+        <summary>View supported projects</summary>
+        <ul class="qa-list">
+          <li>Influencer App</li>
+          <li>Public Helpline</li>
+          <li>Construction App</li>
+          <li>E-commerce Client Project</li>
+          <li>Class Teacher App</li>
+          <li>E-commerce Application</li>
+        </ul>
+      </details>
+      <div class="qa-role">
+        Role: Project support and testing assistance.
+      </div>
+    </article>
+
+    <!-- 4. ASSIGNED PROJECTS -->
+
+    <article class="qa-card" data-category="assigned">
+      <span class="qa-label">Assigned Projects</span>
+      <h3>Mobile Application Projects</h3>
+      <p>Projects assigned for testing and project support.</p>
+      <details>
+        <summary>View project list</summary>
+        <ul class="qa-list">
+          <li>iOS Bible</li>
+          <li>Android Bible</li>
+          <li>Flutter Lite Bible</li>
+          <li>Quran</li>
+          <li>Mugaam – Android</li>
+          <li>Mugaam – iOS</li>
+          <li>Mugaam – Website</li>
+          <li>Thirukkural</li>
+          <li>Dutify</li>
+          <li>Kids Drawing and Coloring App</li>
+          <li>Food Recipe App</li>
+          <li>Freelancer Website</li>
+          <li>Church Management Software</li>
+          <li>Water Can Supply</li>
+          <li>Political Personal Assistant App</li>
+          <li>Car Review App</li>
+          <li>Location Sharing App</li>
+          <li>Union Secretary Application</li>
+          <li>Banner Maker</li>
+          <li>Book Lending App</li>
+          <li>Library Management System</li>
+          <li>Ads Campaign</li>
+        </ul>
+      </details>
+      <div class="qa-role">
+        Role: Assigned project testing and support.
+      </div>
+    </article>
+
+    <!-- 5. DESIGN TESTING -->
+
+    <article class="qa-card" data-category="design">
+      <span class="qa-label">Design Testing</span>
+      <h3>Bible Application – Design Testing</h3>
+      <p>Testing application interfaces, layouts and feature designs.</p>
+      <details>
+        <summary>View design testing features</summary>
+        <ul class="qa-list">
+          <li>Underline Verse by Words</li>
+          <li>Auto-off Screen</li>
+          <li>Eye Comfort</li>
+          <li>Paid Wallpaper</li>
+          <li>Audio Bible Speed Control</li>
+          <li>Clear Cache – Books, Background Music and Audio Bible</li>
+          <li>Fasting Tracker</li>
+          <li>Church Father</li>
+          <li>Daily Mass Reading</li>
+          <li>Jigsaw Puzzle</li>
+          <li>Sliding Puzzle</li>
+          <li>Verse Match</li>
+          <li>Find Word by Letters</li>
+          <li>Crossword</li>
+          <li>Word Search</li>
+          <li>Rosary Prayer</li>
+        </ul>
+      </details>
+      <div class="qa-role">Role: UI and feature design testing.</div>
+    </article>
+
+    <article class="qa-card" data-category="design">
+      <span class="qa-label">Design Testing</span>
+      <h3>Other Application Design Testing</h3>
+      <p>Design testing across different business and utility applications.</p>
+      <details>
+        <summary>View application list</summary>
+        <ul class="qa-list">
+          <li>Construction App</li>
+          <li>Public Helpline</li>
+          <li>Food Recipe App</li>
+          <li>Flower Management Application</li>
+          <li>Water Can Supply</li>
+          <li>Class Teacher App</li>
+          <li>Political Personal Assistant App</li>
+          <li>Church Management Software</li>
+          <li>E-commerce Application</li>
+          <li>Book Lending App</li>
+          <li>Ads Campaign Testing</li>
+        </ul>
+      </details>
+      <div class="qa-role">Role: Design and UI testing.</div>
+    </article>
+
+    <!-- 6. OTHER TESTING -->
+
+    <article class="qa-card" data-category="other">
+      <span class="qa-label">Other Testing</span>
+      <h3>Performance Testing</h3>
+      <p>Performance testing of the Exam Management Website.</p>
+      <div class="qa-tags">
+        <span>Web</span><span>Apache JMeter</span>
+      </div>
+      <div class="qa-role">Role: Performance testing.</div>
+    </article>
+
+    <article class="qa-card" data-category="other">
+      <span class="qa-label">Other Testing</span>
+      <h3>SEO Analysis</h3>
+      <p>SEO analysis of the Skyraan Technologies website.</p>
+      <div class="qa-tags"><span>Website</span><span>SEO</span></div>
+      <div class="qa-role">Role: Website SEO analysis.</div>
+    </article>
+
+    <!-- 7. OTHER RESPONSIBILITIES -->
+
+    <article class="qa-card" data-category="other">
+      <span class="qa-label">Additional Responsibilities</span>
+      <h3>Application Support & Monitoring</h3>
+      <p>Additional technical support and monitoring activities.</p>
+      <details>
+        <summary>View responsibilities</summary>
+        <ul class="qa-list">
+          <li>Chat Support</li>
+          <li>Verifying technical issues reported through Google Play Store</li>
+          <li>Firebase checking for Android and iOS Bible applications</li>
+          <li>Closed testing support for Flutter Lite Bible applications</li>
+        </ul>
+      </details>
+      <div class="qa-role">
+        Role: Technical support, application monitoring and testing support.
+      </div>
+    </article>
+
+  </div>
+
+  <div class="qa-empty" id="qaProjectEmpty">
+    No matching projects found. Try another search.
+  </div>
+    </div>
+  </details>
+
+  </div>
+</section>
+
+<script>
+(() => {
+  const section = document.getElementById("professional-projects");
+  if (!section) return;
+
+  const search = section.querySelector("#qaProjectSearch");
+  const filters = section.querySelectorAll(".qa-filter");
+  const cards = [...section.querySelectorAll(".qa-card")];
+  const count = section.querySelector("#qaProjectCount");
+  const empty = section.querySelector("#qaProjectEmpty");
+  let activeFilter = "all";
+
+  const revealObserver = ("IntersectionObserver" in window)
+    ? new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 })
+    : null;
+
+  cards.forEach((card, index) => {
+    card.style.transitionDelay = `${(index % 6) * 65}ms`;
+    if (revealObserver) revealObserver.observe(card);
+    else card.classList.add("is-visible");
+  });
+
+  function updateProjects() {
+    const term = (search?.value || "").trim().toLowerCase();
+    let visible = 0;
+
+    cards.forEach(card => {
+      const matchesFilter = activeFilter === "all" || card.dataset.category === activeFilter;
+      const matchesSearch = card.textContent.toLowerCase().includes(term);
+      const show = matchesFilter && matchesSearch;
+      card.hidden = !show;
+      if (show) {
+        visible++;
+        card.classList.add("is-visible");
+      }
+    });
+
+    if (count) count.textContent = `${visible} project ${visible === 1 ? "category" : "categories"} displayed`;
+    if (empty) empty.classList.toggle("show", visible === 0);
+  }
+
+  filters.forEach(button => {
+    button.addEventListener("click", () => {
+      filters.forEach(item => {
+        item.classList.remove("active");
+        item.setAttribute("aria-pressed", "false");
+      });
+      button.classList.add("active");
+      button.setAttribute("aria-pressed", "true");
+      activeFilter = button.dataset.filter || "all";
+      updateProjects();
+    });
+    button.setAttribute("aria-pressed", button.classList.contains("active") ? "true" : "false");
+  });
+
+  search?.addEventListener("input", updateProjects);
+  updateProjects();
+})();
+</script>
+
+<!-- 4. PROJECTS SECTION (#projects) -->
+<section class="w-full py-space-xl bg-surface border-b border-surface-variant" id="projects">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">[ 03 / PROJECTS ]</span>
+<div class="w-12 h-px bg-surface-variant"></div>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">Projects I've contributed to.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+            Contributed to nearly 50 projects spanning high-stakes enterprise systems, consumer applications, and mission-critical workflows.
+          </p>
+</div>
+<div class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-high border border-surface-variant">
+<span class="font-headline-md text-headline-md text-secondary-fixed font-bold">50+</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Ecosystem Deliveries</span>
+</div>
+</div>
+<!-- Featured Case Studies (2 Deep Cards) -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-lg mb-space-xl">
+<!-- Project 1: LegalTech -->
+<div class="bg-surface-container-low rounded-2xl border border-surface-variant p-space-lg flex flex-col justify-between hover:border-secondary-fixed/60 transition-all group">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-secondary-fixed uppercase tracking-wider px-space-sm py-1 rounded bg-secondary-fixed/10 border border-secondary-fixed/20">LegalTech • Web Platform</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary group-hover:text-secondary-fixed transition-colors">
+                E-Consultancy Portal for Lawyers &amp; Clients
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs leading-relaxed">
+                Developed a full-featured web-based portal connecting citizens with legal practitioners. Features automated case registration, advocate directory management, categorized legal directories, document transmission, and credential verification approvals.
+              </p>
+</div>
+<!-- Architecture / Tech Spec Badges -->
+<div class="flex flex-wrap gap-space-xs pt-space-xs">
+<span class="font-label-code text-label-code px-space-sm py-1 rounded bg-surface-container text-on-surface-variant border border-surface-variant">PHP</span>
+<span class="font-label-code text-label-code px-space-sm py-1 rounded bg-surface-container text-on-surface-variant border border-surface-variant">MySQL</span>
+<span class="font-label-code text-label-code px-space-sm py-1 rounded bg-surface-container text-on-surface-variant border border-surface-variant">HTML5 / CSS3</span>
+<span class="font-label-code text-label-code px-space-sm py-1 rounded bg-surface-container text-on-surface-variant border border-surface-variant">JavaScript</span>
+</div>
+</div>
+<div class="pt-space-lg mt-space-md border-t border-surface-variant flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant"></span>
+<!-- <a class="inline-flex items-center gap-space-xs font-label-code text-label-code text-secondary-fixed uppercase tracking-wider hover:underline" href="https://drive.google.com/drive/folders/placeholder-project-legal" rel="noopener noreferrer" target="_blank">
+<span>View Project Documentation</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a> -->
+</div>
+</div>
+<!-- Project 2: FinTech -->
+<div class="bg-surface-container-low rounded-2xl border border-surface-variant p-space-lg flex flex-col justify-between hover:border-secondary-fixed/60 transition-all group">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-secondary-fixed uppercase tracking-wider px-space-sm py-1 rounded bg-secondary-fixed/10 border border-secondary-fixed/20">FinTech • Mobile App</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary group-hover:text-secondary-fixed transition-colors">
+                Mobile Application for Individual Financial Entrepreneur
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs leading-relaxed">
+                Engineered an intuitive mobile finance management solution empowering solopreneurs to manage clientele, track multi-currency income and expenses, generate automated invoices, log receipt confirmations, and audit financial wellness metrics.
+              </p>
+</div>
+<!-- Architecture / Tech Spec Badges -->
+<div class="flex flex-wrap gap-space-xs pt-space-xs">
+<span class="font-label-code text-label-code px-space-sm py-1 rounded bg-surface-container text-on-surface-variant border border-surface-variant">PHP Backend</span>
+<span class="font-label-code text-label-code px-space-sm py-1 rounded bg-surface-container text-on-surface-variant border border-surface-variant">MySQL</span>
+<span class="font-label-code text-label-code px-space-sm py-1 rounded bg-surface-container text-on-surface-variant border border-surface-variant">Mobile UI/UX</span>
+<span class="font-label-code text-label-code px-space-sm py-1 rounded bg-surface-container text-on-surface-variant border border-surface-variant">Invoice Engine</span>
+</div>
+</div>
+<div class="pt-space-lg mt-space-md border-t border-surface-variant flex items-center justify-between">
+<!-- <span class="font-label-sm text-label-sm text-on-surface-variant">IJIRT Published</span> -->
+<!-- <a class="inline-flex items-center gap-space-xs font-label-code text-label-code text-secondary-fixed uppercase tracking-wider hover:underline" href="https://drive.google.com/drive/folders/placeholder-project-finance" rel="noopener noreferrer" target="_blank">
+<span>View Project Documentation</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a> -->
+</div>
+</div>
+</div>
+<!-- Domain Ecosystem Grid (Highlighting the 50+ Exposure) -->
+<div class="p-space-lg rounded-2xl bg-surface-container border border-surface-variant">
+<div class="flex items-center gap-space-xs mb-space-md">
+<span class="material-symbols-outlined text-secondary-fixed">hub</span>
+<h4 class="font-label-code text-label-code text-primary uppercase font-bold tracking-widest">
+            Cross-Sector Domain Portfolio (50+ Projects Tested &amp; Researched)
+          </h4>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Sector 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-low border border-surface-variant/80 flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">auto_stories</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Religious Applications</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              End-to-end testing across Holy Bible, Holy Quran, automated Prayer Time notifications, and Church parish management systems.
+            </p>
+</div>
+<!-- Sector 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-low border border-surface-variant/80 flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">domain</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Business &amp; Enterprise</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Human Resource Management Systems (HRMS), Enterprise ERP, Political Campaign Logistical Planners, and Secure Online Exam Portals.
+            </p>
+</div>
+<!-- Sector 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-low border border-surface-variant/80 flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Recruitment Solutions</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Mugaam Recruiter dashboard, Dedicated Candidate Mobile Applications, and Freelance Talent matching algorithmic marketplaces.
+            </p>
+</div>
+<!-- Sector 4 -->
+<div class="p-space-md rounded-xl bg-surface-container-low border border-surface-variant/80 flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">school</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Educational Platforms</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Interactive Kids Drawing &amp; Motor-Skill Apps, Institutional Digital Library repositories, and Academic Grade Book trackers.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. TECHNICAL SKILLS SECTION (#skills) -->
+<section class="w-full py-space-xl bg-surface-container-lowest border-b border-surface-variant" id="skills">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">[ 04 / TECHNICAL SKILLS ]</span>
+<div class="w-12 h-px bg-surface-variant"></div>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">Capabilities Matrix</h2>
+</div>
+<!-- <a class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-wider text-secondary-fixed hover:underline" href="#contact">
+<span>View Skills Documentation</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a> -->
+</div>
+<!-- Skills Categories Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Group 1: Testing -->
+<div class="bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined">rule</span>
+<h3 class="font-headline-md text-headline-md text-primary">Testing &amp; QA</h3>
+</div>
+<div class="flex flex-wrap gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Manual Testing</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Functional Testing</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">UI/UX Testing</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Regression Testing</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">End-to-End Testing</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-secondary-fixed/40 text-secondary-fixed font-label-code text-label-code">Performance Testing</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md border-t border-surface-variant/60 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+
+</div>
+</div>
+<!-- Group 2: Tools & Automation -->
+<div class="bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined">smart_toy</span>
+<h3 class="font-headline-md text-headline-md text-primary">Tools &amp; Automation</h3>
+</div>
+<div class="flex flex-wrap gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-secondary-fixed/40 text-secondary-fixed font-label-code text-label-code">Apache JMeter</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Playwright</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">JavaScript</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Trello</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Defect Trackers</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Git / GitHub</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md border-t border-surface-variant/60 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+
+</div>
+</div>
+<!-- Group 3: Research & Analysis -->
+<div class="bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined">troubleshoot</span>
+<h3 class="font-headline-md text-headline-md text-primary">Research &amp; Analysis</h3>
+</div>
+<div class="flex flex-wrap gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Product Research</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Competitor Analysis</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Feature Analysis</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Gap Analysis</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Market Benchmarks</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md border-t border-surface-variant/60 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+
+</div>
+</div>
+<!-- Group 4: Documentation -->
+<div class="bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined">description</span>
+<h3 class="font-headline-md text-headline-md text-primary">Documentation</h3>
+</div>
+<div class="flex flex-wrap gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Workflow Design</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Bug Reporting</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">BRD / FRD Authoring</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-secondary-fixed/40 text-secondary-fixed font-label-code text-label-code">Test Case Specs</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md border-t border-surface-variant/60 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+
+</div>
+</div>
+<!-- Group 5: Management -->
+<div class="bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined">manage_accounts</span>
+<h3 class="font-headline-md text-headline-md text-primary">Management &amp; Ops</h3>
+</div>
+<div class="flex flex-wrap gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Team Leadership</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Task Allocation</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Project Tracking</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Daily / Weekly Reports</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md border-t border-surface-variant/60 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+
+</div>
+</div>
+<!-- Group 6: Supported Platforms -->
+<div class="bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined">terminal</span>
+<h3 class="font-headline-md text-headline-md text-primary">Supported Platforms</h3>
+</div>
+<div class="flex flex-wrap gap-space-xs mt-space-xs">
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-secondary-fixed/40 text-secondary-fixed font-label-code text-label-code">Apple iOS</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-secondary-fixed/40 text-secondary-fixed font-label-code text-label-code">Google Android</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Flutter Framework</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Web Applications</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code">Desktop Systems</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-md border-t border-surface-variant/60 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. RESEARCH & PUBLICATIONS (#research) -->
+<section class="w-full py-space-xl bg-surface border-b border-surface-variant" id="research">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">[ 05 / RESEARCH &amp; SCHOLARSHIP ]</span>
+<div class="w-12 h-px bg-surface-variant"></div>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">Peer-Reviewed Publications</h2>
+</div>
+<!-- <a class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-wider text-secondary-fixed hover:underline" href="#contact">
+<span>Explore Research Vault</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a> -->
+</div>
+<!-- Journal Publication Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- Paper 1 -->
+<div class="bg-surface-container-low rounded-2xl border border-surface-variant p-space-lg flex flex-col justify-between hover:border-secondary-fixed/60 transition-all">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-secondary-fixed bg-secondary-fixed/10 border border-secondary-fixed/20 px-space-sm py-1 rounded">IJIRT JOURNAL PUBLICATION</span>
+<span class="font-label-code text-label-code text-on-surface-variant">ISSN: 2349-6002</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">
+                Mobile Application for Individual Financial Entrepreneur
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+                Published in the <span class="text-primary font-medium">International Journal of Innovative Research in Technology (IJIRT)</span>.
+              </p>
+<div class="flex flex-wrap items-center gap-space-xs mt-space-sm font-label-code text-label-code text-on-surface-variant">
+<span>Volume 13</span>
+<span>•</span>
+<span>Issue 6</span>
+<span>•</span>
+<span>November 2026</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-sm pt-space-lg mt-space-md border-t border-surface-variant">
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code uppercase tracking-wider hover:border-secondary-fixed hover:text-secondary-fixed transition-colors" href="https://drive.google.com/file/d/1VAgaehSUsIchBuP3SS8ieM51On8CWRMh/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+<span>View Paper</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code uppercase tracking-wider hover:border-secondary-fixed hover:text-secondary-fixed transition-colors" href="https://drive.google.com/file/d/1VAgaehSUsIchBuP3SS8ieM51On8CWRMh/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+<span>Download PDF</span>
+<span class="material-symbols-outlined text-[14px]">download</span>
+</a>
+</div>
+</div>
+<!-- Paper 2 -->
+<div class="bg-surface-container-low rounded-2xl border border-surface-variant p-space-lg flex flex-col justify-between hover:border-secondary-fixed/60 transition-all">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-secondary-fixed bg-secondary-fixed/10 border border-secondary-fixed/20 px-space-sm py-1 rounded">IJIRT JOURNAL PUBLICATION</span>
+<span class="font-label-code text-label-code text-on-surface-variant">ISSN: 2349-6002</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">
+                E-Consultancy Portal for Lawyers and Clients
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+                Published in the <span class="text-primary font-medium">International Journal of Innovative Research in Technology (IJIRT)</span>.
+              </p>
+<div class="flex flex-wrap items-center gap-space-xs mt-space-sm font-label-code text-label-code text-on-surface-variant">
+
+<div class="flex flex-wrap items-center gap-space-xs mt-space-sm font-label-code text-label-code text-on-surface-variant">
+<span>Volume 13</span>
+<span>•</span>
+<span>Issue 7</span>
+<span>•</span>
+<span>December 2026</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-sm pt-space-lg mt-space-md border-t border-surface-variant">
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code uppercase tracking-wider hover:border-secondary-fixed hover:text-secondary-fixed transition-colors" href="https://drive.google.com/file/d/1oO5rwhbTrSvyCiIPpwY7j3Q67cNMY3BI/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+<span>View Paper</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-high border border-surface-variant text-on-surface font-label-code text-label-code uppercase tracking-wider hover:border-secondary-fixed hover:text-secondary-fixed transition-colors" href="https://drive.google.com/file/d/1oO5rwhbTrSvyCiIPpwY7j3Q67cNMY3BI/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+<span>Download PDF</span>
+<span class="material-symbols-outlined text-[14px]">download</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. PAPER PRESENTATIONS (#presentations) -->
+<section class="w-full py-space-xl bg-surface-container-lowest border-b border-surface-variant" id="presentations">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">[ 06 / PRESENTATIONS ]</span>
+<div class="w-12 h-px bg-surface-variant"></div>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">Symposia &amp; Conferences</h2>
+</div>
+<a class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-wider text-secondary-fixed hover:underline" href="#contact">
+<!-- <span>View Presentation Documents</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</a> -->
+</div>
+<!-- Conference Presentation Showcase -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Presentation 1 -->
+<div class="bg-surface-container p-space-md rounded-xl border border-surface-variant flex flex-col justify-between hover:border-secondary-fixed/50 transition-all">
+<div class="flex flex-col gap-space-sm">
+<!-- <span class="font-label-sm text-label-sm text-secondary-fixed font-bold uppercase">CONF_REF 01</span> -->
+<h4 class="font-headline-md text-headline-md text-primary text-base">Mobile Application for Individual Financial Entrepreneur</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Presented at Bannari Amman Institute of Technology, Erode, Tamil Nadu.
+            </p>
+</div>
+<!-- <div class="pt-space-md mt-space-md border-t border-surface-variant/40 flex items-center justify-between text-on-surface-variant font-label-code text-label-code">
+<span>BIT Erode</span>
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">podium</span>
+</div> -->
+</div>
+<!-- Presentation 2 -->
+<div class="bg-surface-container p-space-md rounded-xl border border-surface-variant flex flex-col justify-between hover:border-secondary-fixed/50 transition-all">
+<div class="flex flex-col gap-space-sm">
+<!-- <span class="font-label-sm text-label-sm text-secondary-fixed font-bold uppercase">CONF_REF 02</span> -->
+<h4 class="font-headline-md text-headline-md text-primary text-base">E-Consultancy Portal for Lawyers and Clients</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Presented at State Level Research Conference.
+            </p>
+</div>
+<!-- <div class="pt-space-md mt-space-md border-t border-surface-variant/40 flex items-center justify-between text-on-surface-variant font-label-code text-label-code">
+<span>State Level</span>
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">podium</span>
+</div> -->
+</div>
+<!-- Presentation 3 -->
+<div class="bg-surface-container p-space-md rounded-xl border border-surface-variant flex flex-col justify-between hover:border-secondary-fixed/50 transition-all">
+<div class="flex flex-col gap-space-sm">
+<!-- <span class="font-label-sm text-label-sm text-secondary-fixed font-bold uppercase">CONF_REF 03</span> -->
+<h4 class="font-headline-md text-headline-md text-primary text-base">Cloud Computing Architectures</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Presented at Hindustan College of Arts and Science.
+            </p>
+</div>
+<!-- <div class="pt-space-md mt-space-md border-t border-surface-variant/40 flex items-center justify-between text-on-surface-variant font-label-code text-label-code">
+<span>Hindustan CAS</span>
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">cloud_sync</span>
+</div> -->
+</div>
+<!-- Presentation 4 -->
+<div class="bg-surface-container p-space-md rounded-xl border border-surface-variant flex flex-col justify-between hover:border-secondary-fixed/50 transition-all">
+<div class="flex flex-col gap-space-sm">
+<!-- <span class="font-label-sm text-label-sm text-secondary-fixed font-bold uppercase">CONF_REF 04</span> -->
+<h4 class="font-headline-md text-headline-md text-primary text-base">Edge Computing Paradigms</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Presented at A.V.P. College of Arts and Science.
+            </p>
+</div>
+<!-- <div class="pt-space-md mt-space-md border-t border-surface-variant/40 flex items-center justify-between text-on-surface-variant font-label-code text-label-code">
+<span>A.V.P. CAS</span>
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">memory</span>
+</div> -->
+</div>
+</div>
+</div>
+</section>
+<!-- 8. EDUCATION TIMELINE (#education) -->
+<section class="w-full py-space-xl bg-surface border-b border-surface-variant" id="education">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">[ 07 / ACADEMIC BACKGROUND ]</span>
+<div class="w-12 h-px bg-surface-variant"></div>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">Education Timeline</h2>
+</div>
+<a class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-wider text-secondary-fixed hover:underline" href="#contact">
+<!-- <span>View Education Certificates</span> -->
+<!-- <span class="material-symbols-outlined text-[16px]">north_east</span> -->
+</a>
+</div>
+<!-- Vertical Timeline Track -->
+<div class="relative border-l border-surface-variant ml-4 sm:ml-8 pl-6 sm:pl-10 space-y-space-xl">
+<!-- Milestone 1: MCA -->
+<div class="relative group">
+<div class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-4 h-4 rounded-full bg-secondary-fixed border-4 border-surface shadow-[0_0_12px_rgba(188,245,55,0.6)]"></div>
+<div class="bg-surface-container-low p-space-lg rounded-xl border border-surface-variant flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<h3 class="font-headline-md text-headline-md text-primary">Master of Computer Applications (MCA)</h3>
+<span class="px-space-sm py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-code text-label-code font-bold">88% SCORE</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                Vivekanandha College of Arts and Sciences for Women • Periyar University
+              </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed whitespace-nowrap bg-surface-container px-space-md py-1 rounded border border-surface-variant">2023 – 2025</span>
+</div>
+</div>
+<!-- Milestone 2: B.Sc. CS -->
+<div class="relative group">
+<div class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-4 h-4 rounded-full bg-secondary-fixed/80 border-4 border-surface"></div>
+<div class="bg-surface-container-low p-space-lg rounded-xl border border-surface-variant flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<h3 class="font-headline-md text-headline-md text-primary">Bachelor of Science – Computer Science (B.Sc. CS)</h3>
+<span class="px-space-sm py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-code text-label-code font-bold">90% SCORE</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                A.V.P. College of Arts and Science • Bharathiar University
+              </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed whitespace-nowrap bg-surface-container px-space-md py-1 rounded border border-surface-variant">2020 – 2023</span>
+</div>
+</div>
+<!-- Milestone 3: HSC -->
+<div class="relative group">
+<div class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-4 h-4 rounded-full bg-surface-variant border-4 border-surface"></div>
+<div class="bg-surface-container-low p-space-lg rounded-xl border border-surface-variant flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<h3 class="font-headline-md text-headline-md text-primary">Higher Secondary Certificate (HSC)</h3>
+<span class="px-space-sm py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-code text-label-code font-bold">94% SCORE</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                SR Matric Hr. Sec School • State Board of Tamil Nadu
+              </p>
+</div>
+<span class="font-label-code text-label-code text-on-surface-variant whitespace-nowrap bg-surface-container px-space-md py-1 rounded border border-surface-variant">2019 – 2020</span>
+</div>
+</div>
+<!-- Milestone 4: SSLC -->
+<div class="relative group">
+<div class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-4 h-4 rounded-full bg-surface-variant border-4 border-surface"></div>
+<div class="bg-surface-container-low p-space-lg rounded-xl border border-surface-variant flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<h3 class="font-headline-md text-headline-md text-primary">Secondary School Leaving Certificate (SSLC)</h3>
+<span class="px-space-sm py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-code text-label-code font-bold">92% SCORE</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                MNMC Girls Hr. Sec. School • State Board of Tamil Nadu
+              </p>
+</div>
+<span class="font-label-code text-label-code text-on-surface-variant whitespace-nowrap bg-surface-container px-space-md py-1 rounded border border-surface-variant">2017 – 2018</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. ACHIEVEMENTS & LEADERSHIP (#achievements) -->
+<section class="w-full py-space-xl bg-surface-container-lowest border-b border-surface-variant" id="achievements">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">[ 08 / HONORS &amp; LEADERSHIP ]</span>
+<div class="w-12 h-px bg-surface-variant"></div>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">Accolades &amp; Distinctions</h2>
+</div>
+<a class="inline-flex items-center gap-space-xs font-label-code text-label-code uppercase tracking-wider text-secondary-fixed hover:underline" href="#contact">
+<!-- <span>View Achievement Certificates</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span> -->
+</a>
+</div>
+<!-- Achievement Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Accolade 1 -->
+<div class="bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col justify-between hover:border-secondary-fixed/50 transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary-fixed text-2xl">
+              🏆
+            </div>
+<h3 class="font-headline-md text-headline-md text-primary">Second Rank Holder</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Master of Computer Applications (MCA), Periyar University / Vivekanandha College, 2023–2025.
+            </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed mt-space-md">PERIYAR UNIVERSITY</span>
+</div>
+<!-- Accolade 2 -->
+<div class="bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col justify-between hover:border-secondary-fixed/50 transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary-fixed text-2xl">
+              🥈
+            </div>
+<h3 class="font-headline-md text-headline-md text-primary">Second Rank Holder</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              B.Sc. Computer Science, Bharathiar University / A.V.P. College of Arts &amp; Science, 2023.
+            </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed mt-space-md">BHARATHIAR UNIVERSITY</span>
+</div>
+<!-- Accolade 3 -->
+<div class="bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col justify-between hover:border-secondary-fixed/50 transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary-fixed text-2xl">
+              🎖️
+            </div>
+<h3 class="font-headline-md text-headline-md text-primary">MCA Department President</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Elected Student Leadership &amp; Symposium Chairperson at Vivekanandha College of Arts and Sciences for Women.
+            </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed mt-space-md">STUDENT BODY CHAIR</span>
+</div>
+<!-- Accolade 4 -->
+<div class="bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col justify-between hover:border-secondary-fixed/50 transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary-fixed text-2xl">
+              ⭐
+            </div>
+<h3 class="font-headline-md text-headline-md text-primary">Employee of the Year</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Recognized for exemplary QA diligence, defect density containment, and cross-functional leadership at Skyraan Technologies.
+            </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed mt-space-md">SKYRAAN TECH</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. CERTIFICATIONS & LANGUAGES (#certifications) -->
+<section class="w-full py-space-xl bg-surface border-b border-surface-variant" id="certifications">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl">
+<!-- Certifications Column -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">[ 09 / CREDENTIALS ]</span>
+<div class="w-12 h-px bg-surface-variant"></div>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Verified Certifications</h2>
+</div>
+<div class="space-y-space-md">
+<!-- Cert 1 -->
+ <div class="bg-surface-container-low p-space-md rounded-xl border border-secondary-fixed/40 flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm hover:border-secondary-fixed transition-all">
+  <div class="flex items-center gap-space-md">
+    <div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary-fixed">
+      <span class="material-symbols-outlined">verified</span>
+    </div>
+    <div>
+      <h4 class="font-headline-md text-headline-md text-primary text-base">ISTQB® Certified Tester – Foundation Level (CTFL) v4.0</h4>
+      <p class="font-body-sm text-body-sm text-on-surface-variant">International Software Testing Qualifications Board (ISTQB)</p>
+    </div>
+  </div>
+  <a class="inline-flex items-center gap-space-xs font-label-code text-label-code text-secondary-fixed uppercase tracking-wider hover:underline whitespace-nowrap" href="https://drive.google.com/file/d/1ZdBI_h4TqpQeXoiZfSHfjPFygZ1BhbBg/view?usp=drivesdk" rel="noopener noreferrer" target="_blank">
+    <span>View Certificate</span>
+    <span class="material-symbols-outlined text-[14px]">north_east</span>
+  </a>
+</div>
+
+
+<!-- Cert 2: ISTQB CTFL 4.0 -->
+<div class="bg-surface-container-low p-space-md rounded-xl border border-surface-variant flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm hover:border-secondary-fixed/40 transition-all">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined">workspace_premium</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-primary text-base">JavaScript Playwright Automation</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">QTree Technologies • Recognized by NASSCOM • Grade A (May 2026)</p>
+</div>
+</div>
+<a class="inline-flex items-center gap-space-xs font-label-code text-label-code text-secondary-fixed uppercase tracking-wider hover:underline whitespace-nowrap" href="https://drive.google.com/file/d/1JpiUphLwacv7FXRHeGxi6K-IARaN6K5Y/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+<span>View Certificate</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+</div>
+
+
+
+<!-- Cert 3 -->
+<div class="bg-surface-container-low p-space-md rounded-xl border border-surface-variant flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm hover:border-secondary-fixed/40 transition-all">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined">workspace_premium</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-primary text-base">Advanced PHP Programming</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">KICE Infosystems • A.V.P. College of Arts &amp; Science • Grade A (2022–2023)</p>
+</div>
+</div>
+<a class="inline-flex items-center gap-space-xs font-label-code text-label-code text-secondary-fixed uppercase tracking-wider hover:underline whitespace-nowrap" href="https://drive.google.com/file/d/1YdhfnQbH9ya7Yc42Rfr2f9ymNqZWDR1B/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+<span>View Certificate</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+</div>
+<!-- Cert 3 -->
+<div class="bg-surface-container-low p-space-md rounded-xl border border-surface-variant flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm hover:border-secondary-fixed/40 transition-all">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined">workspace_premium</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-primary text-base">Python Programming</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Microsoft Certified Technology Specialist • Grade A (June 2024)</p>
+</div>
+</div>
+<a class="inline-flex items-center gap-space-xs font-label-code text-label-code text-secondary-fixed uppercase tracking-wider hover:underline whitespace-nowrap" href="https://drive.google.com/file/d/1L06R-NtKCXoVPX7sZIUmksvjO4xxwDxW/view?usp=drive_link" rel="noopener noreferrer" target="_blank">
+<span>View Certificate</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Languages & Fluency Column -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">LINGUISTIC FLUENCY</span>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Languages</h2>
+</div>
+<div class="space-y-space-md">
+<div class="bg-surface-container-low p-space-md rounded-xl border border-surface-variant">
+<div class="flex items-center justify-between">
+<h4 class="font-headline-md text-headline-md text-primary text-base">Tamil</h4>
+<span class="font-label-code text-label-code text-secondary-fixed">NATIVE FLUENCY</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Read, Write, and Speak</p>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full mt-3 overflow-hidden">
+<div class="bg-secondary-fixed h-full w-full"></div>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl border border-surface-variant">
+<div class="flex items-center justify-between">
+<h4 class="font-headline-md text-headline-md text-primary text-base">English</h4>
+<span class="font-label-code text-label-code text-secondary-fixed">PROFESSIONAL WORKING</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Read, Write, and Speak</p>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full mt-3 overflow-hidden">
+<div class="bg-secondary-fixed h-full w-[95%]"></div>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl border border-surface-variant">
+<div class="flex items-center justify-between">
+<h4 class="font-headline-md text-headline-md text-primary text-base">Telugu</h4>
+<!-- <span class="font-label-code text-label-code text-secondary-fixed">PROFESSIONAL WORKING</span> -->
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Speak</p>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full mt-3 overflow-hidden">
+<div class="bg-secondary-fixed h-full w-[90%]"></div>
+</div>
+</div><div class="bg-surface-container-low p-space-md rounded-xl border border-surface-variant">
+<div class="flex items-center justify-between">
+<h4 class="font-headline-md text-headline-md text-primary text-base">Hindi</h4>
+<!-- <span class="font-label-code text-label-code text-secondary-fixed">PROFESSIONAL WORKING</span> -->
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Read, Write</p>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full mt-3 overflow-hidden">
+<div class="bg-secondary-fixed h-full w-[95%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 11. INTERNSHIPS & TRAINING -->
+<section class="w-full py-space-xl bg-surface border-b border-surface-variant" id="internships">
+  <div class="max-w-7xl mx-auto px-gutter">
+    <div class="flex flex-col gap-space-xs mb-space-xl">
+      <div class="flex items-center gap-space-xs">
+        <span class="font-label-code text-label-code text-secondary tracking-widest uppercase">[ 10 / INTERNSHIPS ]</span>
+        <div class="w-12 h-px bg-surface-variant"></div>
+      </div>
+      <h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">Internships &amp; Training</h2>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl leading-relaxed">
+        Practical learning experiences and professional training in web application development.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-space-lg">
+      <!-- Astonish Infotech internship certificate -->
+      <article class="internship-card qa-reveal">
+        <div class="flex items-start justify-between gap-3 flex-wrap">
+          <div>
+            <span class="font-label-code text-label-code text-secondary-fixed uppercase tracking-widest">Internship Certificate</span>
+            <h3 class="font-headline-lg text-headline-lg text-primary mt-2">Astonish Infotech [P] Ltd</h3>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-2">Web Application Development</p>
+          </div>
+          <span class="material-symbols-outlined text-secondary-fixed text-[32px]" aria-hidden="true">workspace_premium</span>
+        </div>
+        <div class="flex flex-wrap gap-2 mt-4">
+          <span class="px-3 py-1 rounded-full text-xs border border-secondary-fixed/25 bg-secondary-fixed/10 text-secondary-fixed">02 Dec 2024 – 30 Apr 2025</span>
+          <span class="px-3 py-1 rounded-full text-xs border border-surface-variant text-on-surface-variant">Tiruchirappalli</span>
+        </div>
+        <!-- <a href="https://drive.google.com/file/d/1mxqOavHdAdkC13et4MoH_K9hpe640wfT/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Open Astonish Infotech internship certificate">
+          <img class="certificate-preview" src="https://drive.google.com/file/d/1mxqOavHdAdkC13et4MoH_K9hpe640wfT/view?usp=sharing" alt="Astonish Infotech Web Application Development internship certificate awarded to Nandhini S">
+        </a> -->
+        <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-5">
+          Successfully completed an internship focused on Web Application Development at Astonish Infotech.
+        </p>
+        <a class="internship-link" href="https://drive.google.com/file/d/1mxqOavHdAdkC13et4MoH_K9hpe640wfT/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+          <span class="material-symbols-outlined text-[17px]">open_in_new</span> View Internship Certificate
+        </a>
+      </article>
+
+      <!-- VaultofCodes offer letter -->
+      <article class="internship-card qa-reveal" data-reveal-delay="1">
+        <div class="flex items-start justify-between gap-3 flex-wrap">
+          <div>
+            <span class="font-label-code text-label-code text-secondary-fixed uppercase tracking-widest">Training &amp; Internship Offer</span>
+            <h3 class="font-headline-lg text-headline-lg text-primary mt-2">VaultofCodes</h3>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-2">Web Development Intern</p>
+          </div>
+          <span class="material-symbols-outlined text-secondary-fixed text-[32px]" aria-hidden="true">description</span>
+        </div>
+        <div class="flex flex-wrap gap-2 mt-4">
+          <span class="px-3 py-1 rounded-full text-xs border border-secondary-fixed/25 bg-secondary-fixed/10 text-secondary-fixed">1 Month • From 05 Feb 2025</span>
+          <span class="px-3 py-1 rounded-full text-xs border border-surface-variant text-on-surface-variant">Online / Remote</span>
+        </div>
+        <!-- <div class="my-5 p-6 rounded-xl bg-surface-container-low border border-surface-variant flex items-center gap-4">
+           <div class="w-14 h-14 shrink-0 rounded-xl bg-secondary-fixed/10 flex items-center justify-center text-secondary-fixed">
+            <span class="material-symbols-outlined text-[32px]">picture_as_pdf</span>
+          </div> 
+           <div>
+            <p class="font-headline-md text-headline-md text-primary">Internship Offer Letter</p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Issued 01 February 2025</p>
+          </div> 
+        </div> -->
+        <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-5">
+          Offered a position in the Training &amp; Internship Program as a Web Development Intern, with hands-on project-based learning.
+        </p>
+        <a class="internship-link" href="https://drive.google.com/file/d/1ySJK_pZOue09z8fMX0nThnt4bCkIR5P0/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+          <span class="material-symbols-outlined text-[17px]">picture_as_pdf</span> View Offer Letter
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 11. CONTACT SECTION (#contact) -->
+<section class="w-full py-space-xl bg-surface-container-lowest" id="contact">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Section Header -->
+<div class="flex flex-col gap-space-xs mb-space-lg">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-code text-label-code text-secondary tracking-widest uppercase">[ 10 / GET IN TOUCH ]</span>
+<div class="w-12 h-px bg-surface-variant"></div>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">
+          Let's build quality into every experience.
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+          Whether it's software quality, product research, or innovative testing frameworks, I'm always excited to explore new challenges and impact-driven initiatives.
+        </p>
+</div>
+<!-- Contact Telemetry Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md mb-space-xl">
+<!-- Direct Email -->
+<a class="bg-surface-container p-space-lg rounded-xl border border-surface-variant hover:border-secondary-fixed transition-all flex flex-col justify-between group" href="mailto:nandhinisenthilkumar7736@gmail.com">
+<div class="flex flex-col gap-space-xs">
+<span class="material-symbols-outlined text-secondary-fixed text-[28px]">alternate_email</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-space-xs">Electronic Transmission</span>
+<p class="font-body-md text-body-md text-primary font-medium break-all group-hover:text-secondary-fixed transition-colors">
+              nandhinisenthilkumar7736@gmail.com
+            </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed pt-space-md flex items-center gap-1">
+<span>Send Direct Message</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</span>
+</a>
+<!-- Phone -->
+<a class="bg-surface-container p-space-lg rounded-xl border border-surface-variant hover:border-secondary-fixed transition-all flex flex-col justify-between group" href="tel:+918072946167">
+<div class="flex flex-col gap-space-xs">
+<span class="material-symbols-outlined text-secondary-fixed text-[28px]">phone_iphone</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-space-xs">Direct Voice Telephony</span>
+<p class="font-body-md text-body-md text-primary font-medium group-hover:text-secondary-fixed transition-colors">
+              +91 80729 46167
+            </p>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed pt-space-md flex items-center gap-1">
+<span>Call Mobile Terminal</span>
+<span class="material-symbols-outlined text-[14px]">call</span>
+</span>
+</a>
+<!-- Location -->
+<div class="bg-surface-container p-space-lg rounded-xl border border-surface-variant flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="material-symbols-outlined text-secondary-fixed text-[28px]">near_me</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-space-xs">Deployment Base</span>
+<p class="font-body-md text-body-md text-primary font-medium">
+              Tiruppur, Tamil Nadu, India
+            </p>
+</div>
+<span class="font-label-code text-label-code text-on-surface-variant pt-space-md flex items-center gap-1">
+<span>Open to Hybrid &amp; Global Remote</span>
+</span>
+</div>
+</div>
+<!-- Master Document Vault Banner Directory
+<div class="p-space-lg rounded-2xl bg-surface-container border border-surface-variant relative overflow-hidden">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md mb-space-md pb-space-md border-b border-surface-variant">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed">folder_special</span>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">Master Document &amp; Artifacts Vault</h3>
+</div>
+<span class="font-label-code text-label-code text-secondary-fixed uppercase">10 REPOSITORIES INDEXED</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-space-sm">
+<a class="p-space-sm rounded-lg bg-surface-container-low border border-surface-variant/70 hover:border-secondary-fixed text-on-surface-variant hover:text-secondary-fixed font-label-code text-label-code flex items-center justify-between transition-colors" href="https://drive.google.com/drive/folders/placeholder-resume" rel="noopener noreferrer" target="_blank">
+<span>01. Resume</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="p-space-sm rounded-lg bg-surface-container-low border border-surface-variant/70 hover:border-secondary-fixed text-on-surface-variant hover:text-secondary-fixed font-label-code text-label-code flex items-center justify-between transition-colors" href="https://drive.google.com/drive/folders/placeholder-experience" rel="noopener noreferrer" target="_blank">
+<span>02. Experience</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="p-space-sm rounded-lg bg-surface-container-low border border-surface-variant/70 hover:border-secondary-fixed text-on-surface-variant hover:text-secondary-fixed font-label-code text-label-code flex items-center justify-between transition-colors" href="https://drive.google.com/drive/folders/placeholder-projects" rel="noopener noreferrer" target="_blank">
+<span>03. Projects</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="p-space-sm rounded-lg bg-surface-container-low border border-surface-variant/70 hover:border-secondary-fixed text-on-surface-variant hover:text-secondary-fixed font-label-code text-label-code flex items-center justify-between transition-colors" href="https://drive.google.com/drive/folders/placeholder-skills" rel="noopener noreferrer" target="_blank">
+<span>04. Skill Specs</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="p-space-sm rounded-lg bg-surface-container-low border border-surface-variant/70 hover:border-secondary-fixed text-on-surface-variant hover:text-secondary-fixed font-label-code text-label-code flex items-center justify-between transition-colors" href="https://drive.google.com/drive/folders/placeholder-research" rel="noopener noreferrer" target="_blank">
+<span>05. Research</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="p-space-sm rounded-lg bg-surface-container-low border border-surface-variant/70 hover:border-secondary-fixed text-on-surface-variant hover:text-secondary-fixed font-label-code text-label-code flex items-center justify-between transition-colors" href="https://drive.google.com/drive/folders/placeholder-presentations" rel="noopener noreferrer" target="_blank">
+<span>06. Presentations</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="p-space-sm rounded-lg bg-surface-container-low border border-surface-variant/70 hover:border-secondary-fixed text-on-surface-variant hover:text-secondary-fixed font-label-code text-label-code flex items-center justify-between transition-colors" href="https://drive.google.com/drive/folders/placeholder-education" rel="noopener noreferrer" target="_blank">
+<span>07. Degrees</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="p-space-sm rounded-lg bg-surface-container-low border border-surface-variant/70 hover:border-secondary-fixed text-on-surface-variant hover:text-secondary-fixed font-label-code text-label-code flex items-center justify-between transition-colors" href="https://drive.google.com/drive/folders/placeholder-achievements" rel="noopener noreferrer" target="_blank">
+<span>08. Honors</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="p-space-sm rounded-lg bg-surface-container-low border border-surface-variant/70 hover:border-secondary-fixed text-on-surface-variant hover:text-secondary-fixed font-label-code text-label-code flex items-center justify-between transition-colors" href="https://drive.google.com/drive/folders/placeholder-certifications" rel="noopener noreferrer" target="_blank">
+<span>09. Certs</span>
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+</a>
+<a class="p-space-sm rounded-lg bg-secondary-fixed/20 border border-secondary-fixed/50 text-secondary-fixed font-label-code text-label-code flex items-center justify-between hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors" href="https://drive.google.com/drive/folders/placeholder-dossier" rel="noopener noreferrer" target="_blank">
+<span>10. Full Dossier</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a> -->
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-surface-variant"><div class="max-w-7xl mx-auto px-gutter py-space-xl"><div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg mb-space-xl"><div class="md:col-span-6 flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs"><span class="font-headline-md text-headline-md text-primary tracking-tight">Nandhini Senthilkumar</span><span class="h-2 w-2 rounded-full bg-secondary-fixed"></span></div><p class="font-label-code text-label-code text-secondary tracking-widest uppercase">Software Tester | QA &amp; R&amp;D Professional</p><p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Designed with curiosity and built for quality.</p></div><div class="md:col-span-4 flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Telemetry &amp; Artifacts</span><div class="flex flex-col gap-space-xs"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary-fixed flex items-center gap-space-xs transition-colors" href="#skills"><span class="material-symbols-outlined text-[14px]">terminal</span>Test Automation Suites &amp; Specs</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary-fixed flex items-center gap-space-xs transition-colors" href="#research"><span class="material-symbols-outlined text-[14px]">description</span>R&amp;D Technical Publications</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary-fixed flex items-center gap-space-xs transition-colors" href="https://github.com/nandhini7762" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined text-[14px]">deployed_code</span>Framework Repositories</a></div></div><div class="md:col-span-2 flex flex-col gap-space-sm md:items-end"><span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Direct Links</span><div class="flex items-center gap-space-sm"><a class="p-space-sm rounded-lg bg-surface-container border border-surface-variant text-on-surface-variant hover:text-secondary-fixed hover:border-secondary-fixed transition-colors" href="#contact"><span class="material-symbols-outlined text-[18px]">mail</span></a><a class="p-space-sm rounded-lg bg-surface-container border border-surface-variant text-on-surface-variant hover:text-secondary-fixed hover:border-secondary-fixed transition-colors" href="https://www.linkedin.com/in/nandhini-senthilkumar-291427276/"><span class="material-symbols-outlined text-[18px]">link</span></a><a aria-label="Back to top" class="p-space-sm rounded-lg bg-surface-container border border-surface-variant text-on-surface-variant hover:text-secondary-fixed hover:border-secondary-fixed transition-colors" href="#hero"><span class="material-symbols-outlined text-[18px]">arrow_upward</span></a></div></div></div><div class="pt-space-md border-t border-surface-container-high flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-code text-label-code text-on-surface-variant"><div>© 2024 Nandhini Senthilkumar. Automated Verification &amp; Research Portfolio.</div><div class="flex items-center gap-space-xs"><span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span><span>SYS STATUS: NORMAL (100% PASS)</span></div></div></div></footer>
+
+
+<script>
+(() => {
+  const toggle = document.querySelector('button[aria-label="Toggle Mobile Menu"]');
+  const menu = document.getElementById('mobile-menu');
+  if (toggle && menu) {
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.addEventListener('click', () => {
+      const isOpen = !menu.classList.contains('hidden');
+      menu.classList.toggle('hidden', isOpen);
+      toggle.setAttribute('aria-expanded', String(!isOpen));
+      const icon = toggle.querySelector('.material-symbols-outlined');
+      if (icon) icon.textContent = isOpen ? 'menu' : 'close';
+    });
+    menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      menu.classList.add('hidden');
+      toggle.setAttribute('aria-expanded', 'false');
+      const icon = toggle.querySelector('.material-symbols-outlined');
+      if (icon) icon.textContent = 'menu';
+    }));
+    window.addEventListener('resize', () => {
+      if (window.innerWidth >= 1280) {
+        menu.classList.add('hidden');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+  document.documentElement.style.scrollBehavior = 'smooth';
+})();
+</script>
+
+<script id="portfolio-premium-interactions">
+(() => {
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const loader = document.getElementById('qaInitialLoader');
+  const fill = document.getElementById('qaLoaderFill');
+  const percent = document.getElementById('qaLoaderPercent');
+  const progress = document.getElementById('qaLoaderProgress');
+  const state = document.getElementById('qaLoaderState');
+  const lines = loader ? [...loader.querySelectorAll('[data-step]')] : [];
+  const finishLoader = () => {
+    if (!loader || loader.classList.contains('is-done')) return;
+    if (fill) fill.style.width = '100%';
+    if (percent) percent.textContent = '100%';
+    if (progress) progress.setAttribute('aria-valuenow', '100');
+    if (state) state.textContent = 'System ready';
+    lines.forEach(line => { line.classList.remove('active'); line.classList.add('done'); });
+    window.setTimeout(() => {
+      loader.classList.add('is-done');
+      document.body.classList.add('portfolio-ready');
+      window.setTimeout(() => loader.remove(), 650);
+    }, reduceMotion ? 0 : 220);
+  };
+
+  if (loader) {
+    if (reduceMotion) {
+      finishLoader();
+    } else {
+      const start = performance.now();
+      const duration = 1850;
+      let rafId = 0;
+      const tick = now => {
+        const ratio = Math.min(1, (now - start) / duration);
+        const eased = 1 - Math.pow(1 - ratio, 2.2);
+        const value = Math.round(eased * 100);
+        if (fill) fill.style.width = value + '%';
+        if (percent) percent.textContent = value + '%';
+        if (progress) progress.setAttribute('aria-valuenow', String(value));
+        const step = Math.min(6, Math.floor(ratio * 7));
+        lines.forEach((line, index) => {
+          line.classList.toggle('active', index === step && ratio < 1);
+          line.classList.toggle('done', index < step || ratio >= 1);
+        });
+        if (state) state.textContent = ratio >= 1 ? 'System ready' : 'Running diagnostics';
+        if (ratio < 1) rafId = requestAnimationFrame(tick);
+        else finishLoader();
+      };
+      rafId = requestAnimationFrame(tick);
+      // Never leave the page covered if the animation frame is interrupted.
+      window.setTimeout(() => { if (loader.isConnected) { cancelAnimationFrame(rafId); finishLoader(); } }, 3200);
+      window.addEventListener('load', () => {
+        if (loader.isConnected && performance.now() - start > 900) finishLoader();
+      }, { once:true });
+    }
+  }
+
+  // Scroll reveal: only animate suitable content blocks; keep the hero immediate.
+  const revealTargets = document.querySelectorAll(
+    'main section:not(#hero) .max-w-7xl > div, main section:not(#hero) article, main section:not(#hero) .qa-highlight, main section:not(#hero) .qa-card'
+  );
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('qa-reveal','is-revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold:0.08, rootMargin:'0px 0px -35px 0px' });
+    revealTargets.forEach((el, index) => {
+      if (!el.classList.contains('qa-card')) {
+        el.classList.add('qa-reveal');
+        el.dataset.revealDelay = String(index % 4);
+      }
+      revealObserver.observe(el);
+    });
+  } else {
+    revealTargets.forEach(el => el.classList.add('is-revealed'));
+  }
+
+  // Sticky header state and active navigation marker.
+  const header = document.querySelector('header');
+  const navLinks = [...document.querySelectorAll('header nav a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  const updateHeader = () => {
+    if (header) header.classList.toggle('is-scrolled', window.scrollY > 18);
+  };
+  updateHeader();
+  window.addEventListener('scroll', updateHeader, { passive:true });
+
+  if ('IntersectionObserver' in window && sections.length) {
+    const sectionObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navLinks.forEach(link => {
+            const active = link.getAttribute('href') === '#' + id;
+            link.classList.toggle('is-active', active);
+            if (active) link.setAttribute('aria-current','location');
+            else link.removeAttribute('aria-current');
+          });
+        }
+      });
+    }, { rootMargin:'-25% 0px -60% 0px', threshold:0 });
+    sections.forEach(section => sectionObserver.observe(section));
+  }
+
+  // Accessible back-to-top control.
+  const backTop = document.createElement('button');
+  backTop.type = 'button';
+  backTop.className = 'qa-back-top';
+  backTop.setAttribute('aria-label','Back to top');
+  backTop.innerHTML = '<span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>';
+  document.body.appendChild(backTop);
+  backTop.addEventListener('click', () => {
+    document.getElementById('hero')?.scrollIntoView({ behavior:reduceMotion ? 'auto' : 'smooth' });
+  });
+  const updateBackTop = () => backTop.classList.toggle('visible', window.scrollY > 500);
+  updateBackTop();
+  window.addEventListener('scroll', updateBackTop, { passive:true });
+
+  // Ensure mobile menu closes after choosing a destination and when Escape is pressed.
+  const mobileMenu = document.getElementById('mobile-menu');
+  const menuToggle = document.querySelector('button[aria-label="Toggle Mobile Menu"]');
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileMenu && !mobileMenu.classList.contains('hidden')) {
+      mobileMenu.classList.add('hidden');
+      menuToggle?.setAttribute('aria-expanded','false');
+      const icon = menuToggle?.querySelector('.material-symbols-outlined');
+      if (icon) icon.textContent = 'menu';
+      menuToggle?.focus();
+    }
+  });
+})();
+</script>
+
+</body></html>
